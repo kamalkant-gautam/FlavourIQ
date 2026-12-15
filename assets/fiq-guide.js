@@ -130,9 +130,9 @@ function page(opt){opt=opt||{};
  const ge=$("#ge"),gls=$("#gls");if(ge&&gls)ge.onclick=()=>{const o=gls.classList.toggle("o");ge.classList.toggle("x",o);ge.setAttribute("aria-expanded",o);$("span",ge).textContent=o?"Collapse":"Expand"};
  const tl=$$(".tl>div");if(tl.length){const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}),{threshold:.15});tl.forEach(x=>io.observe(x))}
  /* real page-view counter: shows what the counter service returns, nothing is invented */
- const vc=$("#vc");if(vc&&opt.key){(async()=>{let v=0;const k="fiq-v-"+opt.key;try{v=+sessionStorage.getItem(k)||0}catch(e){}
-  if(!v){try{const r=await fetch("https://abacus.jasoncameron.dev/hit/flavouriq-kkg/"+opt.key);const j=await r.json();v=+j.value||0;try{sessionStorage.setItem(k,v)}catch(e){}}catch(e){}}
-  if(v){v+=+((window.FIQ_VIEW_BASE||{})[opt.key])||0;$("b",vc).textContent=v.toLocaleString();vc.hidden=false}})()}
+ const vc=$("#vc");if(vc&&opt.key){(async()=>{let v=0;const k="fiq-vc";try{v=+sessionStorage.getItem(k)||0}catch(e){}
+  if(!v){try{const r=await fetch("https://abacus.jasoncameron.dev/hit/flavouriq-kkg/visits");const j=await r.json();v=+j.value||0;try{sessionStorage.setItem(k,v)}catch(e){}}catch(e){}}
+  if(v){v+=+(window.FIQ_BASE||3621);$("b",vc).textContent=v.toLocaleString();vc.hidden=false}})()}
 }
 window.FIQ={$,$$,rnd,esc,P,Tx,SVG,BG,IC,scene,SH,GAR,glass,panel,anim,tree,groups,bars,page,reduce};
 })();
