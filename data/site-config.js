@@ -1,4 +1,3 @@
-/* Flavour IQ site settings.
-   FIQ_VIEW_BASE: starting number for each guide page's reader counter.
-   It is set to 3621, the site's visitor count, and every real new visit is added on top of it. */
-window.FIQ_VIEW_BASE={alcohol:3621,cocktails:3621,"cocktail-recipes":3621};
+/* FIQ_BASE: the starting number for every page view counter (landing page and all guides).
+   Each page shows FIQ_BASE + the real site-wide visits counted by the counter service, so all pages show the same number. */
+window.FIQ_BASE=3621;
