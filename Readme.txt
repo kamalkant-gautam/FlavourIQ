@@ -10,7 +10,7 @@ Created by Kamal Kant Gautam.
 ## Features
 
 - Landing page with a frosted-glass navigation bar, curtain scroll effect and day/night mode
-- Food and Beverage guide menus (Pasta, Cheese, Pastry, Tea, Coffee, Beverages, Non-Alcoholic, Water, Alcohol, Cocktails, Cocktail Recipes)
+- Food and Beverage guide menus (Pasta, Cheese, Pastry, Cooking Methods, Tea, Coffee, Beverages, Non-Alcoholic, Water, Alcohol, Cocktails, Cocktail Recipes)
 - Search across all guides
 - Quiz: 30 random questions per attempt from a growing question bank, with badges, explanations and feedback
 - Trending in Industry section with the latest posts from trade websites
@@ -20,7 +20,7 @@ Created by Kamal Kant Gautam.
 
 index.html                  Main website (landing, trending, about, contact)
 quiz.html                   The quiz
-guides/                     one HTML file per guide (pasta, cheese, pastry, tea, coffee, beverage, non-alcoholic,
+guides/                     one HTML file per guide (pasta, cheese, pastry, cooking-methods, tea, coffee, beverage, non-alcoholic,
                             water, alcohol, cocktails, cocktail-recipes)
 assets/                     fiq-guide.css and fiq-guide.js (shared by the alcohol, cocktail and recipe pages),
                             fiq-common.css/js, fiq-popup.css/js, logo.png, favicon.png, apple-touch-icon.png, bosch.otf,
