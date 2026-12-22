@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seafood, Explained | FlavourIQ</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/fiq-common.css"><link rel="stylesheet" href="../assets/fiq-guide.css">
+<style>
+/* ===== Seafood Guide Theme & Custom Components ===== */
+:root{
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --ink:#1b2a30;
+  --mut:#566c74;
+  --teal:#0d6575;
+  --gold:#e39a1c;
+  --coral:#d65432;
+  --line:#d8e4e8;
+  --hero:linear-gradient(160deg,#0b2630,#0d5264 58%,#157a8c);
+  --ok:#277a4b;
+  --no:#c8372a;
+}
+:root[data-t=dark]{
+  --bg:#0e171b;
+  --card:#162329;
+  --ink:#ebf3f5;
+  --mut:#9ab0b8;
+  --teal:#3fb4c7;
+  --gold:#f4c245;
+  --coral:#f07a52;
+  --line:#253841;
+  --hero:linear-gradient(160deg,#07161c,#0a3644 58%,#105363);
+  --ok:#6fce8f;
+  --no:#ff7a6a;
+}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 Karla,sans-serif}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.2}
+section{max-width:1040px;margin:0 auto;padding:52px 18px 10px}
+.lead{color:var(--mut);max-width:740px;font-size:1.02rem}
+.nl{position:relative;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nl::-webkit-scrollbar{display:none}
+.nl a{flex:0 0 auto;white-space:nowrap;padding:5px 12px;border-radius:999px;opacity:.62;transition:opacity .35s ease,background-color .35s ease,transform .35s ease;font-size:.88rem}
+.nl a.on{opacity:1;background:rgba(13,101,117,.18);color:var(--teal);font-weight:600}
+:root[data-t=dark] .nl a.on{background:rgba(63,180,199,.22)}
+.hero{background:var(--hero);color:#fff;padding:64px 18px 88px;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:0 0 10px}
+.hero p{max-width:640px;margin:0 auto;opacity:.92;font-size:1.05rem}
+.hero-art{width:min(620px,96%);height:auto;display:block;margin:22px auto 0;position:relative;z-index:2;overflow:hidden;border-radius:12px}
+.sf-swim{animation:sfSwim 11s linear infinite}
+.sf-tail{transform-box:fill-box;transform-origin:0% 50%;animation:sfTail 0.65s ease-in-out infinite alternate}
+.sf-float-a{animation:sfFloat 3.6s ease-in-out infinite}
+.sf-float-b{animation:sfFloat 4.2s ease-in-out -1.4s infinite}
+.sf-ant-1{transform-box:fill-box;transform-origin:0% 100%;animation:sfWig 1.1s ease-in-out infinite alternate}
+.sf-ant-2{transform-box:fill-box;transform-origin:0% 100%;animation:sfWig 0.85s ease-in-out -0.4s infinite alternate}
+.sf-lid{transform-box:fill-box;transform-origin:50% 92%;animation:sfClam 3.8s ease-in-out infinite}
+.sf-pearl{transform-box:fill-box;transform-origin:50% 50%;animation:sfPearl 3.8s ease-in-out infinite}
+@keyframes sfSwim{0%{transform:translateX(560px) translateY(0px)}25%{transform:translateX(260px) translateY(-6px)}50%{transform:translateX(-40px) translateY(4px)}75%{transform:translateX(-340px) translateY(-5px)}100%{transform:translateX(-640px) translateY(0px)}}
+@keyframes sfTail{0%{transform:scaleX(1) skewY(-5deg)}100%{transform:scaleX(0.84) skewY(6deg)}}
+@keyframes sfFloat{0%,100%{transform:translateY(0px)}50%{transform:translateY(-11px)}}
+@keyframes sfWig{0%{transform:rotate(-10deg)}100%{transform:rotate(12deg)}}
+@keyframes sfClam{0%,15%,100%{transform:scaleY(1) translateY(0px)}45%,65%{transform:scaleY(0.58) translateY(-14px)}}
+@keyframes sfPearl{0%,15%,100%{opacity:0.25;transform:scale(0.82)}45%,65%{opacity:1;transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.sf-swim,.sf-tail,.sf-float-a,.sf-float-b,.sf-ant-1,.sf-ant-2,.sf-lid,.sf-pearl{animation:none}}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{padding:6px 13px;border-radius:999px;color:#fff;font-size:.84rem;font-weight:600}
+.grp{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:18px}
+.card-det{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,var(--teal));border-radius:14px;padding:12px 16px}
+.card-det[open]{border-color:var(--c,var(--teal))}
+.card-det summary{cursor:pointer;display:flex;align-items:center;gap:12px;font-family:Fraunces,serif;font-weight:700;list-style:none}
+.card-det summary::-webkit-details-marker{display:none}
+.card-det summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .2s;flex:none}
+.card-det[open] summary::after{transform:rotate(-135deg)}
+.card-det summary img{flex:0 0 58px;width:58px;height:58px;border-radius:10px;background:var(--bg);padding:4px}
+.card-det summary small{display:block;font:400 .82rem Karla,sans-serif;color:var(--mut);margin-top:2px}
+.card-det .body{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:.94rem}
+.card-det .body p{margin:.45em 0}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.meta-row span{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:3px 10px;font-size:.78rem;color:var(--ink)}
+.meta-row span b{color:var(--teal)}
+.fresh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.fresh-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fresh-card h3{font-size:1.02rem;margin:0 0 6px;color:var(--teal)}
+.fresh-card p{margin:0;font-size:.9rem;color:var(--mut)}
+.fresh-card .ok{color:var(--ok);font-weight:600}
+.fresh-card .no{color:var(--no);font-weight:600}
+
+/* Interactive Fish Cuts Diagram */
+.cuts-lab{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+@media(max-width:760px){.cuts-lab{grid-template-columns:1fr}}
+.fish-svg-wrap{background:#0c1a1f;border-radius:14px;padding:14px}
+.fish-svg-wrap svg{width:100%;height:auto;display:block}
+.cut-zone{cursor:pointer;transition:opacity .2s,transform .2s}
+.cut-zone:hover,.cut-zone.active{filter:brightness(1.22)}
+.cut-zone.active rect,.cut-zone.active path,.cut-zone.active polygon,.cut-zone.active ellipse{stroke:#f4c245;stroke-width:3}
+.cut-panel h3{margin:0 0 6px;color:var(--teal);font-size:1.35rem}
+.cut-panel .badge{display:inline-block;background:var(--gold);color:#1c2227;font-weight:700;font-size:.75rem;padding:2px 10px;border-radius:999px;margin-bottom:8px}
+.cut-panel p{margin:.4em 0;font-size:.94rem}
+.cut-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.cut-btns button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:16px;padding:4px 11px;font:600 .8rem Karla,sans-serif;cursor:pointer}
+.cut-btns button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+/* Cooking Method Interactive Matcher */
+.matcher{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.matcher-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.m-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.m-card h4{margin:0 0 4px;font-family:Fraunces,serif;color:var(--teal);font-size:1rem}
+.m-card p{margin:0;font-size:.89rem;color:var(--mut)}
+
+/* Habitat & Seasonal cards */
+.hab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:16px}
+.hab-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--hc,var(--teal));border-radius:14px;padding:16px}
+.hab-card h3{margin:0 0 6px;font-size:1.12rem;color:var(--hc,var(--teal))}
+.hab-card p{margin:.35em 0;font-size:.92rem}
+
+/* Raw safety banner */
+.safety-box{background:linear-gradient(135deg,var(--card),var(--bg));border:1.5px solid var(--coral);border-left:5px solid var(--coral);border-radius:14px;padding:16px 18px;margin:16px 0}
+.safety-box h3{margin:0 0 6px;color:var(--coral);font-size:1.1rem}
+.safety-box p{margin:.35em 0;font-size:.93rem}
+
+/* Roe cards */
+.roe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:16px}
+.roe-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.roe-head{display:flex;align-items:center;gap:12px}
+.roe-dot{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;box-shadow:inset -3px -3px 6px rgba(0,0,0,.35),inset 3px 3px 6px rgba(255,255,255,.35)}
+.roe-card h3{margin:0;font-size:1.08rem}
+.roe-card small{color:var(--mut);font-size:.82rem}
+.roe-card p{margin:0;font-size:.91rem}
+.cond-tag{align-self:flex-start;font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--teal)}
+
+/* Sauce & Drink tables/cards */
+.rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0 18px}
+.rule-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
+.rule-card b{display:block;font-family:Fraunces,serif;color:var(--teal);margin-bottom:4px}
+.rule-card p{margin:0;font-size:.9rem;color:var(--mut)}
+
+/* Glossary search */
+.gl-search{width:100%;max-width:340px;padding:8px 14px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);font:inherit;font-size:.92rem;margin-bottom:14px;display:none}
+.gl-search.o{display:block}
+.gl-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.gl-item b{font-family:Fraunces,serif;color:var(--teal);display:block;margin-bottom:3px}
+.gl-item p{margin:0;font-size:.92rem;color:var(--mut)}
+
+/* Form status toast */
+.f-msg{margin-top:8px;font-size:.88rem;font-weight:600;min-height:1.2em}
+.f-msg.ok{color:var(--ok)}.f-msg.err{color:var(--no)}
+
+/* Tree tweaks */
+.t .n.g{min-width:142px}.t .n.l{width:178px}
+</style></head><body>
+<div id="bar"></div>
+<nav class="fn">
+  <a class="fiq-home" href="../index.html" aria-label="Flavour IQ home"><img src="../assets/logo.png" alt="Flavour IQ"></a>
+  <div class="nl" id="navLinks">
+    <a href="#intro">Meaning</a>
+    <a href="#classify">Classification</a>
+    <a href="#habitat">Waters &amp; Seasons</a>
+    <a href="#cuts">Cuts of Fish</a>
+    <a href="#cooking">Cooking Methods</a>
+    <a href="#raw">Raw &amp; Cuisines</a>
+    <a href="#curing">Curing</a>
+    <a href="#roe">Fish Eggs</a>
+    <a href="#sauces">Sauces</a>
+    <a href="#drinks">Drinks</a>
+    <a href="#gl">Glossary</a>
+  </div>
+  <button id="tg">Dark</button>
+</nav>
+<header class="hero" id="hero">
+  <div class="hin">
+    <h1>Seafood, Explained</h1>
+    <p>From fin fish and shellfish to global cuts, gentle heat, curing, fish roe, classic sauces, and effortless drink pairings — a complete reference to cooking and understanding the bounty of the water.</p>
+  </div>
+  <!-- Animated flat two-tone geometric vector hero art matching FlavourIQ palette -->
+  <svg class="hero-art" viewBox="0 0 640 240" aria-hidden="true">
+    <!-- Big Black & Blue Fish swimming smoothly from right to left in the upper lane -->
+    <g class="sf-swim">
+      <g transform="translate(150,-22) scale(0.86)">
+        <ellipse cx="188" cy="108" rx="92" ry="44" fill="#4f86a6"/>
+        <path d="M96 108 C96 84 137 64 188 64 C239 64 280 84 280 108 Z" fill="#2d353c"/>
+        <polygon class="sf-tail" points="270,108 314,70 303,108 314,146" fill="#1c2227"/>
+        <path d="M166 65 L202 36 L220 67 Z" fill="#f4c245"/>
+        <path d="M174 150 L204 172 L214 148 Z" fill="#d99b26"/>
+        <path d="M138 88 C148 102 148 118 138 132" stroke="#f5efe6" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+        <circle cx="122" cy="98" r="8.5" fill="#f5efe6"/>
+        <circle cx="120" cy="98" r="4.2" fill="#1c2227"/>
+        <path d="M168 92 L176 122 M194 88 L202 124 M220 92 L228 122" stroke="#f5efe6" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+      </g>
+    </g>
+
+    <!-- Floating Prawn (Crustacean) with wiggling antennae in lower-left -->
+    <g transform="translate(110,96) scale(0.92)">
+      <g class="sf-float-a">
+        <path d="M26 112 C22 58 68 24 114 44 C132 52 138 72 122 86 C110 96 92 90 96 74 C98 64 110 66 110 72" fill="#e05a2b"/>
+        <path d="M26 112 C24 82 44 50 82 42 C66 62 56 88 56 112 Z" fill="#b53e16"/>
+        <polygon points="26,112 8,132 30,134 46,120" fill="#f4c245"/>
+        <path d="M54 62 L72 74 M72 50 L88 64 M94 46 L104 62" stroke="#f5efe6" stroke-width="3.2" stroke-linecap="round"/>
+        <path class="sf-ant-1" d="M120 52 Q146 30 158 14" stroke="#f5efe6" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.88"/>
+        <path class="sf-ant-2" d="M126 62 Q152 50 166 42" stroke="#f5efe6" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.82"/>
+        <circle cx="114" cy="58" r="4.5" fill="#1c2227"/>
+      </g>
+    </g>
+
+    <!-- Floating Opening & Closing Bivalve / Mussel Shell (Mollusc) in lower-right -->
+    <g transform="translate(415,116) scale(0.96)">
+      <g class="sf-float-b">
+        <path d="M12 72 C12 96 34 108 56 108 C78 108 100 96 100 72 L84 86 H28 Z" fill="#7a5330"/>
+        <ellipse cx="56" cy="74" rx="42" ry="18" fill="#2d353c"/>
+        <g class="sf-pearl">
+          <circle cx="56" cy="70" r="12" fill="#f5efe6"/>
+          <circle cx="52" cy="66" r="4" fill="#f4c245"/>
+        </g>
+        <g class="sf-lid">
+          <path d="M10 74 C10 34 34 16 56 16 C78 16 102 34 102 74 L84 86 H28 Z" fill="#c9a97c"/>
+          <path d="M56 16 C78 16 102 34 102 74 L84 86 H56 Z" fill="#a67c52"/>
+          <path d="M56 26 V80 M38 32 L48 80 M74 32 L64 80 M22 48 L38 80 M90 48 L74 80" stroke="#f5efe6" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg class="wv" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0 Z" fill="var(--bg)"/></svg>
+  <svg class="wv b" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36 Q150 6 300 36 T600 36 T900 36 T1200 36 V60 H0 Z" fill="var(--bg)"/></svg>
+</header>
+
+<!-- 1. FULL INTRODUCTION & MEANING -->
+<section id="intro">
+  <p class="eb">Start here</p>
+  <h2>What Does "Seafood" Mean?</h2>
+  <p class="lead"><strong>Seafood</strong> is the umbrella culinary term for any edible aquatic life harvested from oceans, seas, estuaries, rivers, or freshwater lakes. While the word literally mentions the sea, in kitchens worldwide it covers both <strong>saltwater</strong> and <strong>freshwater</strong> species — spanning vertebrate <strong>fin fish</strong>, invertebrate <strong>shellfish</strong> (crustaceans and molluscs), and edible fish roe.</p>
+  <div class="g2" style="margin-top:18px">
+    <div class="box">
+      <h3>Why Seafood Cooks Differently from Meat</h3>
+      <p>Land animals support their body weight against gravity, so their muscles are wrapped in thick, tough collagen fibres that require long slow cooking to soften. Aquatic creatures float in water. Their muscle fibres are short, layered into delicate flakes called <em>myotomes</em>, and held together by thin connective tissue that melts rapidly at low temperatures (around <strong>50–60°C</strong>). That is why fish cooks in minutes — and turns dry or chalky just as quickly if overheated.</p>
+    </div>
+    <div class="box">
+      <h3>Nutrition &amp; Flavour Profile</h3>
+      <p>Seafood provides high-quality, easily digestible protein for the human body, along with essential minerals (iodine, selenium, zinc) and heart-healthy <strong>omega-3 fatty acids</strong> (especially in oily fish). Flavour comes from clean briny minerals, sweet amino acids (glycine and alanine in prawns and scallops), and natural umami nucleotides (inosinate) that intensify when gently seared, cured, or paired with bright acidity.</p>
+    </div>
+  </div>
+
+  <div class="pill-row">
+    <span class="pill" style="background:#0d6575">0–2°C Ideal storage on ice</span>
+    <span class="pill" style="background:#4f86a6">50–55°C Oily fish silky core</span>
+    <span class="pill" style="background:#d65432">58–63°C Lean white fish flakes cleanly</span>
+    <span class="pill" style="background:#c98a1c">65°C+ Overcooked &amp; dry for most fillets</span>
+  </div>
+
+  <h3 style="margin-top:28px">How to Judge Freshness at a Glance</h3>
+  <div class="fresh-grid">
+    <div class="fresh-card">
+      <h3>Eyes</h3>
+      <p><span class="ok">Fresh:</span> Clear, bright, bulging, and glossy.<br><span class="no">Avoid:</span> Sunken, cloudy, grey, or bloodshot eyes.</p>
+    </div>
+    <div class="fresh-card">
+      <h3>Gills</h3>
+      <p><span class="ok">Fresh:</span> Vivid cherry-red to deep pink, clean and moist.<br><span class="no">Avoid:</span> Brown, greyish, or coated in thick slime.</p>
+    </div>
+    <div class="fresh-card">
+      <h3>Flesh &amp; Skin</h3>
+      <p><span class="ok">Fresh:</span> Firm, elastic (springs back when pressed), shiny metallic skin, intact scales.<br><span class="no">Avoid:</span> Soft, mushy, dull skin, or gaping flakes.</p>
+    </div>
+    <div class="fresh-card">
+      <h3>Smell &amp; Shells</h3>
+      <p><span class="ok">Fresh:</span> Clean sea breeze, cucumber, or wet stone; live bivalves tightly closed (or snap shut when tapped).<br><span class="no">Avoid:</span> Sour, ammonia, or sharp "fishy" odour; cracked or gaping dead shells.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CATEGORIES & CLASSIFICATION -->
+<section id="classify">
+  <p class="eb">The big picture</p>
+  <h2>Categories &amp; Classification of Seafood</h2>
+  <p class="lead">Every type of seafood falls into two primary biological families — <strong>Fin Fish</strong> (vertebrates with internal skeletons) and <strong>Shellfish</strong> (invertebrates with external shells or soft bodies). Knowing a species' category immediately tells you its bone structure, fat content, yield, and how to handle it in the kitchen.</p>
+
+  <div class="box" style="margin:18px 0">
+    <h3 style="text-align:center;margin-bottom:10px">Seafood Classification Tree</h3>
+    <div class="t" id="sfTree"></div>
+  </div>
+
+  <p class="mut" style="margin:14px 0 4px">Tap any category below to expand its full culinary specifications, anatomy, and examples:</p>
+  <div class="grp" id="catCards"></div>
+</section>
+
+<!-- 3. WATER HABITATS & SEASONALITY -->
+<section id="habitat">
+  <p class="eb">Where they live &amp; when they peak</p>
+  <h2>Saltwater, Freshwater, River &amp; Seasonal Fish</h2>
+  <p class="lead">Water salinity, current strength, temperature, and spawning cycles directly shape a fish's muscle density, fat reserves, bone structure, and taste on the plate.</p>
+
+  <div class="hab-grid">
+    <div class="hab-card" style="--hc:#0d6575">
+      <h3>Saltwater (Marine) Fish</h3>
+      <p><strong>Habitat:</strong> Open oceans, deep seas, and coastal reefs (saline water).</p>
+      <p><strong>Character:</strong> Clean, briny, mineral-rich flavour with firmer muscle and fewer tiny pin bones. Higher in natural omega-3 oils.</p>
+      <p><strong>Examples:</strong> Tuna, snapper, kingfish (<em>surmai</em>), pomfret, cod, mackerel, sea bass, halibut, sardines.</p>
+    </div>
+    <div class="hab-card" style="--hc:#4f86a6">
+      <h3>Freshwater Fish</h3>
+      <p><strong>Habitat:</strong> Still or slow-moving inland lakes, reservoirs, and ponds.</p>
+      <p><strong>Character:</strong> Mild, delicate, slightly sweet flesh that can carry a subtle earthy note (from <em>geosmin</em> in lakebeds). Many carp-family species have fine Y-shaped intramuscular pin bones.</p>
+      <p><strong>Examples:</strong> Rohu, catla, tilapia, carp, perch, freshwater catfish, pike.</p>
+    </div>
+    <div class="hab-card" style="--hc:#277a4b">
+      <h3>River &amp; Estuarine Fish</h3>
+      <p><strong>Habitat:</strong> Fast-flowing rivers, mountain streams, and brackish river mouths where salt meets fresh water. Includes <em>anadromous</em> fish that live at sea and swim upriver to spawn.</p>
+      <p><strong>Character:</strong> Leaner, tauter, cleaner-tasting flesh from swimming against currents; migratory fish store rich fat before entering rivers.</p>
+      <p><strong>Examples:</strong> River trout, mahseer, river prawn (<em>scampi</em>), barramundi (<em>bhetki</em>), and migratory hilsa (<em>ilish</em>) &amp; wild salmon.</p>
+    </div>
+    <div class="hab-card" style="--hc:#e39a1c">
+      <h3>Seasonal Fish</h3>
+      <p><strong>Why seasons matter:</strong> Fish build peak fat reserves just before spawning, then turn lean afterward. Fishing bans during monsoon/breeding months also protect stocks.</p>
+      <p><strong>Peak Examples:</strong> <em>Monsoon (Jun–Sep):</em> Hilsa/Ilish. <em>Post-Monsoon &amp; Winter (Oct–Feb):</em> Mackerel, sardines, pomfret, oysters ("R" months in cool waters). <em>Summer:</em> Wild salmon, tuna, soft-shell crabs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. UNDERSTANDING THE CUTS OF FISH -->
+<section id="cuts">
+  <p class="eb">Butchery &amp; portioning</p>
+  <h2>Understanding the Cuts of Fish</h2>
+  <p class="lead">How a fish is cut determines how evenly it cooks, whether bones add flavour, and how it presents on the plate. Tap any zone on the interactive fish diagram below — or filter the full illustrated cuts guide across <strong>International</strong>, <strong>Indian</strong>, and <strong>Asian</strong> cuisines.</p>
+
+  <!-- Interactive Fish Anatomy Cut Map -->
+  <div class="cuts-lab">
+    <div class="fish-svg-wrap">
+      <svg viewBox="0 0 520 230" role="img" aria-label="Interactive diagram of fish cuts">
+        <!-- Base fish silhouette -->
+        <path d="M52 115 C74 62 170 38 295 44 C370 48 424 72 448 115 C424 158 370 182 295 186 C170 192 74 168 52 115 Z" fill="#1e313a"/>
+        <!-- Tail fin -->
+        <polygon points="438,115 504,64 488,115 504,166" fill="#2d353c"/>
+        <!-- Dorsal & pelvic fins -->
+        <path d="M210 46 L278 16 L318 46 Z" fill="#3a4c56"/>
+        <path d="M230 185 L276 212 L292 184 Z" fill="#3a4c56"/>
+        <!-- Head / Eye -->
+        <path d="M52 115 C74 68 118 52 146 50 L146 180 C118 178 74 162 52 115 Z" fill="#2d353c"/>
+        <circle cx="90" cy="96" r="10" fill="#f5efe6"/>
+        <circle cx="88" cy="96" r="5" fill="#1c2227"/>
+
+        <!-- Interactive Zones -->
+        <g class="cut-zone" data-cut="kama">
+          <path d="M126 122 L160 118 L156 178 C138 176 126 164 126 122 Z" fill="#f4c245" opacity="0.88"/>
+          <text x="142" y="156" fill="#1c2227" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Kama</text>
+        </g>
+        <g class="cut-zone" data-cut="gada">
+          <path d="M150 52 L212 46 L212 112 L150 112 Z" fill="#4f86a6" opacity="0.9"/>
+          <text x="181" y="84" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Gada</text>
+        </g>
+        <g class="cut-zone" data-cut="peti">
+          <path d="M162 116 L212 116 L212 183 L158 178 Z" fill="#e05a2b" opacity="0.9"/>
+          <text x="186" y="154" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Peti</text>
+        </g>
+        <g class="cut-zone active" data-cut="supreme">
+          <polygon points="216,46 284,46 266,112 216,112" fill="#d65432" opacity="0.94"/>
+          <text x="246" y="84" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Suprême</text>
+        </g>
+        <g class="cut-zone" data-cut="pave">
+          <rect x="216" y="116" width="66" height="64" rx="4" fill="#c9a97c" opacity="0.92"/>
+          <text x="249" y="152" fill="#1c2227" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Pavé</text>
+        </g>
+        <g class="cut-zone" data-cut="darne">
+          <path d="M288 47 L344 54 L344 176 L288 182 Z" fill="#0d6575" opacity="0.92"/>
+          <text x="316" y="118" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Darne</text>
+          <text x="316" y="132" fill="#f4c245" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">(Steak)</text>
+        </g>
+        <g class="cut-zone" data-cut="goujon">
+          <path d="M348 56 C386 64 418 84 438 115 C418 146 386 166 348 174 Z" fill="#f4c245" opacity="0.88"/>
+          <text x="386" y="112" fill="#1c2227" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Tail /</text>
+          <text x="386" y="126" fill="#1c2227" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Karla,sans-serif">Goujon</text>
+        </g>
+        <!-- Spine line cue -->
+        <line x1="148" y1="114" x2="438" y2="114" stroke="#f5efe6" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.55"/>
+        <text x="260" y="220" fill="#9fb2b4" font-size="11" text-anchor="middle" font-family="Karla,sans-serif">Tap any highlighted zone on the fish to inspect the cut</text>
+      </svg>
+    </div>
+    <div class="cut-panel" id="cutPanel"></div>
+  </div>
+
+  <div class="f" id="cutFilters">
+    <button class="on" data-f="all">All Cuts (14)</button>
+    <button data-f="intl">International / Classic French</button>
+    <button data-f="indian">Indian Regional</button>
+    <button data-f="asian">Asian / Japanese</button>
+  </div>
+  <div class="grp" id="cutCards"></div>
+</section>
+
+<!-- 5. HANDLING, TREATMENT & COOKING METHODS -->
+<section id="cooking">
+  <p class="eb">Technique &amp; heat</p>
+  <h2>How to Treat &amp; Cook Seafood</h2>
+  <p class="lead">Great seafood cooking is 80% preparation and restraint. Because fish proteins set rapidly and carry very little fat in lean species, matching the <strong>right method</strong> to the <strong>right fish and cut</strong> makes the difference between silky flakes and dry rubber.</p>
+
+  <div class="g2" style="margin-top:16px">
+    <div class="box">
+      <h3>5 Golden Rules of Handling</h3>
+      <p><strong>1. Keep it ice-cold (0–2°C):</strong> Store seafood on crushed ice over a perforated tray so meltwater drains away — never let fish sit in stagnant water.</p>
+      <p><strong>2. Blot bone-dry before searing:</strong> Surface moisture creates steam instead of a crisp crust. Pat fillets dry with paper towels right before hitting a hot pan.</p>
+      <p><strong>3. Score skin &amp; press gently:</strong> Make shallow slashes across thick fish skin so it stays flat instead of curling in hot oil.</p>
+      <p><strong>4. Respect carryover heat:</strong> Pull fish off the heat 2–3°C early; residual heat finishes the centre while resting.</p>
+      <p><strong>5. The Cephalopod Rule:</strong> Cook squid and octopus either <em>flash-fast</em> (under 2 minutes) or <em>low-and-slow</em> (45–90 minutes). Anything in between turns tough.</p>
+    </div>
+    <div class="box">
+      <h3>Whole Fish vs. Cut Portions</h3>
+      <p><strong>When to cook Whole:</strong> Choose whole fish (scaled, gutted, gills removed) for <em>steaming, baking, salt-crusting, roasting, or grilling/tandoor</em>. The skin and backbone insulate delicate flesh, prevent drying, and release rich gelatin and sweetness into the meat.</p>
+      <p><strong>When to cook Cut (Fillets, Steaks, Cubes):</strong> Choose fillets, pavés, or suprêmes for <em>pan-searing, poaching, and en papillote</em> where quick, even heat and boneless eating matter. Choose bone-in steaks (darnes) for <em>grilling, shallow-frying, and curries</em> so portions hold their shape.</p>
+    </div>
+  </div>
+
+  <!-- Interactive Method Matcher -->
+  <div class="matcher">
+    <h3 style="margin:0 0 4px">Interactive Cooking Method Matcher</h3>
+    <p class="mut" style="margin:0 0 10px">Pick a seafood type to see its ideal cooking methods, best cut, target core temperature, and what to avoid:</p>
+    <div class="f" id="matchBtns"></div>
+    <div class="matcher-out" id="matchOut"></div>
+  </div>
+
+  <h3 style="margin-top:24px">Cooking Methods by Seafood Type</h3>
+  <div class="grp" id="methodCards"></div>
+</section>
+
+<!-- 6. RAW CONSUMPTION & WORLD CUISINES -->
+<section id="raw">
+  <p class="eb">Uncooked &amp; global traditions</p>
+  <h2>Raw Seafood &amp; Global Cuisines</h2>
+  <p class="lead">Eating raw fish is one of the purest expressions of freshness — from Japanese sashimi to Peruvian ceviche. However, not every fish is safe to eat raw, and understanding parasite control and handling is non-negotiable.</p>
+
+  <div class="safety-box">
+    <h3>Which Fish Can Be Consumed Raw — And Why Freezing Matters</h3>
+    <p><strong>Safe candidates (Saltwater, open-ocean &amp; clean-water species):</strong> Tuna (bluefin, yellowfin, bigeye), farmed Atlantic salmon, yellowtail (<em>hamachi</em>), sea bream (<em>tai</em>), flounder, mackerel (usually vinegar-cured), sea scallops, oysters, sea urchin (<em>uni</em>), and sweet prawns (<em>amaebi</em>).</p>
+    <p><strong>Avoid raw (Freshwater &amp; river fish):</strong> Carp, rohu, catfish, trout, and wild river fish carry a significantly higher risk of freshwater parasites (such as liver flukes and tapeworms) and should always be thoroughly cooked.</p>
+    <p><strong>What "Sashimi-Grade" / "Sushi-Grade" actually means:</strong> It is not just freshness — it means the fish was bled cleanly at sea (often via <em>ikejime</em>), kept strictly cold, and <strong>parasite-destroyed by commercial ultra-low freezing</strong> (typically −20°C for 7 days or −35°C for 15 hours, per FDA/EU food-safety standards; certain large deep-ocean tuna species are exempt due to low parasite incidence).</p>
+  </div>
+
+  <div class="grp" id="rawCards"></div>
+
+  <h3 style="margin-top:26px">How Major World Cuisines Treat Seafood</h3>
+  <div class="tw box" style="margin-top:10px">
+    <table>
+      <thead><tr><th>Cuisine</th><th>Signature Approach</th><th>Key Aromatics &amp; Classics</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Japanese</strong></td><td>Purity, precision knife work, umami layering, minimal interference.</td><td>Dashi, soy, mirin, yuzu, wasabi — <em>sashimi, nigiri, tempura, teriyaki, shioyaki</em>.</td></tr>
+        <tr><td><strong>French</strong></td><td>Gentle poaching, crisp-skin pan-searing, and refined butter/stock emulsions.</td><td>Shallots, white wine, tarragon, fumet, butter — <em>sole meunière, bouillabaisse, quenelles</em>.</td></tr>
+        <tr><td><strong>Indian Coastal</strong></td><td>Vibrant spice pastes, souring agents, coconut, mustard oil, and dry-roast masalas.</td><td>Kokum, tamarind, curry leaf, coconut, mustard — <em>Goan fish curry, Bengali shorshe ilish, Kerala moilee, rava-fried surmai, tandoori pomfret</em>.</td></tr>
+        <tr><td><strong>Mediterranean</strong></td><td>Whole-fish grilling, olive oil, citrus, herbs, and tomato-saffron stews.</td><td>Extra-virgin olive oil, lemon, garlic, oregano, capers — <em>branzino al forno, Italian crudo, Spanish paella, grilled octopus</em>.</td></tr>
+        <tr><td><strong>Southeast Asian</strong></td><td>Balance of salty, sour, sweet, and aromatic heat; whole steaming and wok-searing.</td><td>Fish sauce, lime, lemongrass, galangal, ginger, scallions — <em>Cantonese steamed sea bass, Thai tom yum, Vietnamese nuoc cham</em>.</td></tr>
+        <tr><td><strong>Nordic &amp; Latin American</strong></td><td>Curing, cold-smoking, and bright citrus acid-cooking.</td><td>Dill, juniper, rye, lime, chilli, coriander — <em>Swedish gravlax, Peruvian ceviche, Mexican aguachile</em>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 7. CURING & PRESERVATION METHODS -->
+<section id="curing">
+  <p class="eb">Science of preservation &amp; texture</p>
+  <h2>Curing Seafood: Why &amp; How It Works</h2>
+  <p class="lead">Before refrigeration, curing kept coastal communities fed through winter. Today, chefs cure fish not just for shelf life, but to <strong>transform texture and deepen flavour</strong> — turning soft raw flesh into silky, sliceable ribbons and concentrating umami.</p>
+
+  <div class="box" style="margin:16px 0">
+    <h3>Why Cure Fish? (Even Fish Eaten Raw or Lightly Cooked)</h3>
+    <p><strong>1. Osmosis &amp; Firming:</strong> Salt and sugar draw free water out of muscle cells, tightening loose fibres so delicate fish (like salmon or mackerel) can be sliced paper-thin without tearing.</p>
+    <p><strong>2. Microbial Safety:</strong> Lowering water activity (<em>a<sub>w</sub></em>) and pH slows down spoilage bacteria and extends chilled storage.</p>
+    <p><strong>3. Seasoning &amp; Less Weeping:</strong> A brief light brine seasons fish evenly to the core and dissolves surface proteins so less white <em>albumin</em> oozes out when cooked.</p>
+    <p><strong>4. Flavour Transformation:</strong> Smoke, botanicals, vinegar, or natural fermentation add complex layers impossible to achieve with heat alone.</p>
+  </div>
+
+  <div class="grp" id="curingCards"></div>
+</section>
+
+<!-- 8. FISH EGGS (ROE & CAVIAR) -->
+<section id="roe">
+  <p class="eb">Delicacies of the water</p>
+  <h2>Fish Eggs (Roe &amp; Caviar)</h2>
+  <p class="lead"><strong>Roe</strong> is the culinary name for the fully ripe internal egg masses of fish and certain marine creatures (like sea urchin and lobster). Depending on the species and how it is processed, roe is enjoyed ice-cold and uncooked, cured and grated like cheese, or spiced and pan-fried.</p>
+  <div class="roe-grid" id="roeGrid"></div>
+</section>
+
+<!-- 9. SAUCE PAIRINGS -->
+<section id="sauces">
+  <p class="eb">Finishing &amp; balance</p>
+  <h2>Classic &amp; Global Sauce Pairings</h2>
+  <p class="lead">Seafood sauces follow one clear principle: <strong>lift, don't bury</strong>. Lean white fish welcomes rich butter or creamy emulsions; oily fish craves sharp acidity, herbs, or bright spice to cut through its natural richness.</p>
+
+  <div class="f" id="sauceFilters">
+    <button class="on" data-f="all">All Sauces</button>
+    <button data-f="western">Classic French &amp; Western</button>
+    <button data-f="asian">Asian &amp; Indian</button>
+  </div>
+  <div class="grp" id="sauceCards"></div>
+</section>
+
+<!-- 10. DRINKS & BEVERAGE PAIRINGS (GENERIC & EASY TO UNDERSTAND) -->
+<section id="drinks">
+  <p class="eb">Easy beverage guide</p>
+  <h2>Simple Drink Pairings for Seafood</h2>
+  <p class="lead">You do not need a sommelier's dictionary to pair drinks with seafood. Keep three everyday rules in mind — they work equally well for wine, beer, cocktails, and non-alcoholic drinks.</p>
+
+  <div class="rule-grid">
+    <div class="rule-card">
+      <b>1. Match Weight with Weight</b>
+      <p>Light, flaky fish calls for light, crisp drinks. Meaty, grilled, or creamy seafood handles fuller, richer drinks.</p>
+    </div>
+    <div class="rule-card">
+      <b>2. Acidity Acts Like Lemon</b>
+      <p>Crisp, citrusy, or slightly tangy drinks brighten fish and slice cleanly through fried batters and butter sauces.</p>
+    </div>
+    <div class="rule-card">
+      <b>3. Go Easy on Heavy Tannins</b>
+      <p>Bold, tannic red wines can clash with fish oils and taste metallic. Stick to crisp whites, sparkling, rosé, light beers, or chillable light reds.</p>
+    </div>
+    <div class="rule-card">
+      <b>4. Cool Down the Spice</b>
+      <p>With spicy Indian or Asian seafood, choose slightly chilled, fruity, off-dry, or refreshing citrus/herbal drinks rather than high-alcohol burns.</p>
+    </div>
+  </div>
+
+  <div class="f" id="drinkFilters">
+    <button class="on" data-f="all">All Drinks</button>
+    <button data-f="wine">Wine &amp; Bubbles</button>
+    <button data-f="beer">Beer</button>
+    <button data-f="cocktail">Cocktails</button>
+    <button data-f="na">Non-Alcoholic</button>
+  </div>
+  <div class="tw box">
+    <table id="drinkTable">
+      <thead>
+        <tr>
+          <th>Seafood Style</th>
+          <th data-col="wine">Wine &amp; Bubbles</th>
+          <th data-col="beer">Beer</th>
+          <th data-col="cocktail">Simple Cocktails</th>
+          <th data-col="na">Non-Alcoholic</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Delicate White Fish</strong><br><small class="mut">Sole, cod, steamed pomfret</small></td>
+          <td data-col="wine">Crisp, light dry white (Pinot Grigio, Sauvignon Blanc) or dry sparkling</td>
+          <td data-col="beer">Light lager, Pilsner, or Belgian wheat beer</td>
+          <td data-col="cocktail">Gin &amp; Tonic with lemon peel, light Vodka Soda</td>
+          <td data-col="na">Sparkling water with lemon &amp; mint, iced white or green tea</td>
+        </tr>
+        <tr>
+          <td><strong>Rich &amp; Oily Fish</strong><br><small class="mut">Salmon, mackerel, grilled tuna</small></td>
+          <td data-col="wine">Fuller white (lightly oaked Chardonnay), dry Rosé, or chilled light red (Pinot Noir)</td>
+          <td data-col="beer">Pale Ale, Amber Lager, or crisp Saison</td>
+          <td data-col="cocktail">Dry Martini, Negroni Sbagliato, or Whisky Highball</td>
+          <td data-col="na">Ginger-lime cooler, iced oolong tea, cranberry spritzer</td>
+        </tr>
+        <tr>
+          <td><strong>Shellfish &amp; Bivalves</strong><br><small class="mut">Oysters, prawns, crab, lobster</small></td>
+          <td data-col="wine">Brut Champagne / Prosecco, Muscadet, or unoaked Chardonnay (with buttered lobster)</td>
+          <td data-col="beer">Crisp Pilsner, Witbier, or dry Stout (classic with oysters)</td>
+          <td data-col="cocktail">Classic Margarita, French 75, or Bloody Mary</td>
+          <td data-col="na">Fresh lime soda, cucumber-basil tonic, coconut water</td>
+        </tr>
+        <tr>
+          <td><strong>Raw, Sashimi &amp; Ceviche</strong><br><small class="mut">Sushi, crudo, poke</small></td>
+          <td data-col="wine">Bone-dry sparkling, Albariño, Riesling, or chilled Junmai Sake</td>
+          <td data-col="beer">Crisp Japanese rice lager (Asahi/Sapporo style)</td>
+          <td data-col="cocktail">Yuzu/lime Highball, Paloma, or light Gin Rickey</td>
+          <td data-col="na">Cold-brew green tea (sencha), yuzu or lime fizz</td>
+        </tr>
+        <tr>
+          <td><strong>Fried &amp; Spiced Curries</strong><br><small class="mut">Fish &amp; chips, Goan/Malabar curry, tandoori</small></td>
+          <td data-col="wine">Off-dry Riesling, Gewürztraminer, fruity Rosé, or Prosecco</td>
+          <td data-col="beer">Crisp Lager, Hefeweizen, or session IPA</td>
+          <td data-col="cocktail">Mojito, Dark &amp; Stormy, or citrus Spritz</td>
+          <td data-col="na">Kokum sharbat, salted nimbu pani, iced ginger beer</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 11. TERMINOLOGY & EXPANDABLE GLOSSARY -->
+<section id="gl">
+  <p class="eb">Speak the language</p>
+  <div class="gh">
+    <h2>A Glossary of Seafood Terms</h2>
+    <button id="ge" aria-expanded="false"><span>Expand</span><svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <input type="search" id="glSearch" class="gl-search" placeholder="Filter seafood terms (e.g. ikejime, fumet, darne)...">
+  <div class="g2" id="gls"></div>
+</section>
+
+<footer>Compiled by Kamal Kant Gautam · FlavourIQ<br><small>Part of the Flavour IQ food series.</small><br><span class="vc" id="vc" hidden><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><b></b> readers</span></footer>
+<button class="fab" id="q" aria-label="Ask a question">?</button><button class="fab" id="top" aria-label="Back to top">↑</button>
+<div id="m"><form id="qf"><h3>Have a question?</h3><input name="name" placeholder="Name" required><input name="email" type="email" placeholder="Email" required><textarea name="message" rows="4" placeholder="Message" required></textarea><button class="b" id="sb">Send</button> <button type="button" class="b" id="mc" style="background:var(--mut)">Close</button></form></div>
+<script src="../data/site-config.js"></script><script src="../assets/fiq-guide.js"></script>
+<script>
+const ICONS = {"round_fish": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGVsbGlwc2UgY3g9IjYyIiBjeT0iNjAiIHJ4PSIzOCIgcnk9IjIwIiBmaWxsPSIjNGY4NmE2Ii8+CiAgICAgICAgPHBhdGggZD0iTTI0IDYwIEMyNCA0OSA0MSA0MCA2MiA0MCBDODMgNDAgMTAwIDQ5IDEwMCA2MCBaIiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSI5NCw2MCAxMTIsNDQgMTA4LDYwIDExMiw3NiIgZmlsbD0iIzFjMjIyNyIvPgogICAgICAgIDxwYXRoIGQ9Ik01NCA0MSBMNjggMjggTDc2IDQyIFoiIGZpbGw9IiNmNGMyNDUiLz4KICAgICAgICA8cGF0aCBkPSJNNTYgNzggTDY4IDg4IEw3MiA3NyBaIiBmaWxsPSIjZDk5YjI2Ii8+CiAgICAgICAgPHBhdGggZD0iTTQwIDUyIEM0NCA1OCA0NCA2NCA0MCA3MCIgc3Ryb2tlPSIjZjVlZmU2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxjaXJjbGUgY3g9IjMzIiBjeT0iNTUiIHI9IjQiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjU1IiByPSIyIiBmaWxsPSIjMWMyMjI3Ii8+CiAgICA8L3N2Zz4=", "flat_fish": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGVsbGlwc2UgY3g9IjYwIiBjeT0iNjIiIHJ4PSI0MiIgcnk9IjI2IiBmaWxsPSIjYzlhOTdjIi8+CiAgICAgICAgPHBhdGggZD0iTTE4IDYyIEE0MiAyNiAwIDAgMSAxMDIgNjIgWiIgZmlsbD0iI2E2N2M1MiIvPgogICAgICAgIDxwb2x5Z29uIHBvaW50cz0iOTgsNjIgMTE0LDUwIDExMiw2MiAxMTQsNzQiIGZpbGw9IiM3YTUzMzAiLz4KICAgICAgICA8Y2lyY2xlIGN4PSIzNCIgY3k9IjU0IiByPSI0IiBmaWxsPSIjZjVlZmU2Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzMiIGN5PSI1NCIgcj0iMiIgZmlsbD0iIzFjMjIyNyIvPgogICAgICAgIDxjaXJjbGUgY3g9IjQyIiBjeT0iNjMiIHI9IjQiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI0MSIgY3k9IjYzIiByPSIyIiBmaWxsPSIjMWMyMjI3Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iNjIiIGN5PSI1MiIgcj0iNCIgZmlsbD0iIzdhNTMzMCIgb3BhY2l0eT0iMC41NSIvPgogICAgICAgIDxjaXJjbGUgY3g9Ijc2IiBjeT0iNjQiIHI9IjUiIGZpbGw9IiM3YTUzMzAiIG9wYWNpdHk9IjAuNDUiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI1OCIgY3k9IjcyIiByPSIzLjUiIGZpbGw9IiM3YTUzMzAiIG9wYWNpdHk9IjAuNSIvPgogICAgPC9zdmc+", "oily_fish": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGVsbGlwc2UgY3g9IjYwIiBjeT0iNjAiIHJ4PSI0MCIgcnk9IjE4IiBmaWxsPSIjZTA1YTJiIi8+CiAgICAgICAgPHBhdGggZD0iTTIwIDYwIEMyMCA1MCAzOCA0MiA2MCA0MiBDODIgNDIgMTAwIDUwIDEwMCA2MCBaIiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSI5NSw2MCAxMTMsNDQgMTA3LDYwIDExMyw3NiIgZmlsbD0iIzFjMjIyNyIvPgogICAgICAgIDxwYXRoIGQ9Ik00OCA0NCBMNTQgNTYgTTYwIDQzIEw2NiA1NiBNNzIgNDUgTDc4IDU2IiBzdHJva2U9IiNmNGMyNDUiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICA8Y2lyY2xlIGN4PSIzMCIgY3k9IjU2IiByPSIzLjgiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8Y2lyY2xlIGN4PSIyOSIgY3k9IjU2IiByPSIxLjkiIGZpbGw9IiMxYzIyMjciLz4KICAgIDwvc3ZnPg==", "crustacean": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTI2IDc4IEMyNCA0NCA1NCAyNCA4NCAzNiBDOTYgNDEgMTAwIDU1IDkwIDY0IEM4MiA3MCA3MCA2NiA3MiA1NiBDNzQgNDkgODIgNTAgODIgNTQiIGZpbGw9IiNlMDVhMmIiLz4KICAgICAgICA8cGF0aCBkPSJNMjYgNzggQzI0IDU4IDM4IDM4IDYyIDMzIEM1MiA0NiA0NiA2MiA0NiA3OCBaIiBmaWxsPSIjYjUzZTE2Ii8+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIyNiw3OCAxNCw5MCAyOCw5MiAzOCw4NCIgZmlsbD0iI2Y0YzI0NSIvPgogICAgICAgIDxwYXRoIGQ9Ik00NCA0NiBMNTYgNTQgTTU2IDM4IEw2NiA0OCBNNzAgMzYgTDc2IDQ3IiBzdHJva2U9IiNmNWVmZTYiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICA8cGF0aCBkPSJNODggNDIgUTEwNCAyOCAxMTAgMTggTTkyIDQ4IFExMDggNDIgMTE0IDM4IiBzdHJva2U9IiNjOWE5N2MiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI4NCIgY3k9IjQ2IiByPSIzIiBmaWxsPSIjMWMyMjI3Ii8+CiAgICA8L3N2Zz4=", "bivalve": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTIwIDc0IEMyMCA0MCA0MiAyNCA2MCAyNCBDNzggMjQgMTAwIDQwIDEwMCA3NCBMODQgOTIgSDM2IFoiIGZpbGw9IiMyZDM1M2MiLz4KICAgICAgICA8cGF0aCBkPSJNNjAgMjQgQzc4IDI0IDEwMCA0MCAxMDAgNzQgTDg0IDkyIEg2MCBaIiBmaWxsPSIjMWMyMjI3Ii8+CiAgICAgICAgPHBhdGggZD0iTTYwIDMyIEw2MCA4NCBNNDQgMzYgTDUyIDg0IE03NiAzNiBMNjggODQgTTMxIDUwIEw0NCA4NCBNODkgNTAgTDc2IDg0IiBzdHJva2U9IiM0Zjg2YTYiIHN0cm9rZS13aWR0aD0iMi44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjcwIiByPSIxMCIgZmlsbD0iI2Y1ZWZlNiIvPgogICAgICAgIDxjaXJjbGUgY3g9IjU3IiBjeT0iNjciIHI9IjMiIGZpbGw9IiNmNGMyNDUiLz4KICAgIDwvc3ZnPg==", "univalve": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTMwIDg0IEMyMCA2NCAyOCAzNCA1NiAyNiBDODAgMjAgOTggMzggOTQgNjIgQzkwIDg0IDY0IDk0IDQyIDg4IFoiIGZpbGw9IiNjOWE5N2MiLz4KICAgICAgICA8cGF0aCBkPSJNNTYgMjYgQzgwIDIwIDk4IDM4IDk0IDYyIEM5MCA4NCA2NCA5NCA2MCA5MCBMNjAgMjYgWiIgZmlsbD0iI2E2N2M1MiIvPgogICAgICAgIDxwYXRoIGQ9Ik02MiA1NiBDNjIgNDggNzIgNDYgNzYgNTQgQzgwIDY0IDY4IDc0IDU2IDcwIEM0MiA2NiA0MCA0NiA1NiAzOCIgc3Ryb2tlPSIjZjVlZmU2IiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjQ0IiBjeT0iODQiIHJ4PSIxNiIgcnk9IjgiIGZpbGw9IiNmNGMyNDUiLz4KICAgIDwvc3ZnPg==", "cephalopod": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTQwIDUyIEM0MCAyOCA1MCAxOCA2MCAxOCBDNzAgMTggODAgMjggODAgNTIgQzgwIDYyIDcyIDY4IDYwIDY4IEM0OCA2OCA0MCA2MiA0MCA1MiBaIiBmaWxsPSIjZTA1YTJiIi8+CiAgICAgICAgPHBhdGggZD0iTTYwIDE4IEM3MCAxOCA4MCAyOCA4MCA1MiBDODAgNjIgNzIgNjggNjAgNjggWiIgZmlsbD0iI2I1M2UxNiIvPgogICAgICAgIDxwYXRoIGQ9Ik00NCA2NCBDMzYgNzggMjggODQgMjQgOTYgTTUyIDY4IEM0OCA4MiA0NCA5MiA0MCAxMDIgTTY4IDY4IEM3MiA4MiA3NiA5MiA4MCAxMDIgTTc2IDY0IEM4NCA3OCA5MiA4NCA5NiA5NiIgc3Ryb2tlPSIjZTA1YTJiIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxjaXJjbGUgY3g9IjUyIiBjeT0iNTAiIHI9IjQiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI1MiIgY3k9IjUwIiByPSIyIiBmaWxsPSIjMWMyMjI3Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iNjgiIGN5PSI1MCIgcj0iNCIgZmlsbD0iI2Y1ZWZlNiIvPgogICAgICAgIDxjaXJjbGUgY3g9IjY4IiBjeT0iNTAiIHI9IjIiIGZpbGw9IiMxYzIyMjciLz4KICAgIDwvc3ZnPg==", "cut_whole": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGVsbGlwc2UgY3g9IjU4IiBjeT0iNjAiIHJ4PSIzOCIgcnk9IjIwIiBmaWxsPSIjNGY4NmE2Ii8+CiAgICAgICAgPHBhdGggZD0iTTIwIDYwIEEzOCAyMCAwIDAgMSA5NiA2MCBaIiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSI5Miw2MCAxMTAsNDQgMTA2LDYwIDExMCw3NiIgZmlsbD0iIzFjMjIyNyIvPgogICAgICAgIDxjaXJjbGUgY3g9IjMwIiBjeT0iNTYiIHI9IjMuNSIgZmlsbD0iI2Y1ZWZlNiIvPjxjaXJjbGUgY3g9IjI5IiBjeT0iNTYiIHI9IjEuOCIgZmlsbD0iIzFjMjIyNyIvPgogICAgICAgIDxwYXRoIGQ9Ik00NCA1MCBMNTAgNzAgTTU2IDQ4IEw2MiA3MiBNNjggNTAgTDc0IDcwIiBzdHJva2U9IiNmNGMyNDUiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwvc3ZnPg==", "cut_dressed": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTI2IDQyIEg4OCBDOTQgNDggOTQgNzIgODggNzggSDI2IEMyMiA3MCAyMiA1MCAyNiA0MiBaIiBmaWxsPSIjNGY4NmE2Ii8+CiAgICAgICAgPHBhdGggZD0iTTI2IDQyIEg4OCBDOTIgNDYgOTMgNTMgOTMgNjAgSDIzIEMyMyA1MiAyNCA0NiAyNiA0MiBaIiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPHJlY3QgeD0iMzQiIHk9IjU0IiB3aWR0aD0iNDYiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiNmNWVmZTYiIG9wYWNpdHk9IjAuNiIvPgogICAgICAgIDxwYXRoIGQ9Ik05MiA0OCBMMTA0IDQyIE05MiA3MiBMMTA0IDc4IiBzdHJva2U9IiNjOWE5N2MiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwvc3ZnPg==", "cut_fillet": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTE4IDcyIEMyNCA0NCA1MiAzNiAxMDIgNDQgQzk2IDY2IDc0IDgyIDI4IDgyIFoiIGZpbGw9IiNlMDVhMmIiLz4KICAgICAgICA8cGF0aCBkPSJNMTggNzIgQzI0IDU4IDQ2IDUyIDk2IDU0IEM5MCA3MCA3MCA4MiAyOCA4MiBaIiBmaWxsPSIjZjRjMjQ1IiBvcGFjaXR5PSIwLjM1Ii8+CiAgICAgICAgPHBhdGggZD0iTTM0IDUyIEw0NCA3NiBNNTAgNDggTDYwIDc2IE02NiA0NyBMNzQgNzIgTTgyIDQ4IEw4OCA2NiIgc3Ryb2tlPSIjZjVlZmU2IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjgiLz4KICAgIDwvc3ZnPg==", "cut_supreme": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTIyIDc2IEw0NCAzOCBIOTQgTDcyIDc2IFoiIGZpbGw9IiNlMDVhMmIiLz4KICAgICAgICA8cGF0aCBkPSJNMjIgNzYgTDcyIDc2IEw3NiA4NCBMMjYgODQgWiIgZmlsbD0iIzJkMzUzYyIvPgogICAgICAgIDxwYXRoIGQ9Ik00NiA0NiBMMzggNzAgTTYyIDQ2IEw1NCA3MCBNNzggNDYgTDcwIDcwIiBzdHJva2U9IiNmNWVmZTYiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuODUiLz4KICAgIDwvc3ZnPg==", "cut_darne": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGVsbGlwc2UgY3g9IjYwIiBjeT0iNjAiIHJ4PSIzNCIgcnk9IjMwIiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjYwIiBjeT0iNjAiIHJ4PSIyOCIgcnk9IjI0IiBmaWxsPSIjZTA1YTJiIi8+CiAgICAgICAgPHBhdGggZD0iTTYwIDM2IEEyOCAyNCAwIDAgMSA4OCA2MCBBMjggMjQgMCAwIDEgNjAgODQgWiIgZmlsbD0iI2I1M2UxNiIgb3BhY2l0eT0iMC41Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iNjAiIGN5PSI1NiIgcj0iNiIgZmlsbD0iI2Y1ZWZlNiIvPgogICAgICAgIDxwYXRoIGQ9Ik01NCA2OCBRNjAgNzYgNjYgNjgiIHN0cm9rZT0iI2Y1ZWZlNiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwvc3ZnPg==", "cut_troncon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHJlY3QgeD0iMjAiIHk9IjQwIiB3aWR0aD0iODAiIGhlaWdodD0iNDAiIHJ4PSIxNCIgZmlsbD0iIzJkMzUzYyIvPgogICAgICAgIDxyZWN0IHg9IjI1IiB5PSI0NSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjMwIiByeD0iMTAiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8cmVjdCB4PSIyNSIgeT0iNjAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxNSIgcng9IjYiIGZpbGw9IiNjOWE5N2MiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1IiBmaWxsPSIjMmQzNTNjIi8+CiAgICAgICAgPGxpbmUgeDE9IjM2IiB5MT0iNjAiIHgyPSI4NCIgeTI9IjYwIiBzdHJva2U9IiMyZDM1M2MiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8L3N2Zz4=", "cut_pave": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIyNCw1MiA3OCw0MCA5OCw1NCA0NCw2NiIgZmlsbD0iI2UwNWEyYiIvPgogICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMjQsNTIgNDQsNjYgNDQsODYgMjQsNzIiIGZpbGw9IiNiNTNlMTYiLz4KICAgICAgICA8cG9seWdvbiBwb2ludHM9IjQ0LDY2IDk4LDU0IDk4LDc0IDQ0LDg2IiBmaWxsPSIjZjRjMjQ1Ii8+CiAgICAgICAgPHBvbHlnb24gcG9pbnRzPSI0NCw4MCA5OCw2OCA5OCw3NCA0NCw4NiIgZmlsbD0iIzJkMzUzYyIvPgogICAgICAgIDxwYXRoIGQ9Ik00MCA1MCBMNTQgNTkgTTU2IDQ2IEw3MCA1NSBNNzIgNDMgTDg0IDUxIiBzdHJva2U9IiNmNWVmZTYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwvc3ZnPg==", "cut_goujon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHJlY3QgeD0iMjAiIHk9IjM0IiB3aWR0aD0iNzYiIGhlaWdodD0iMTQiIHJ4PSI3IiB0cmFuc2Zvcm09InJvdGF0ZSgtOCA1OCA0MSkiIGZpbGw9IiNmNGMyNDUiLz4KICAgICAgICA8cmVjdCB4PSIyMiIgeT0iNTQiIHdpZHRoPSI3OCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNkOTliMjYiLz4KICAgICAgICA8cmVjdCB4PSIyMCIgeT0iNzQiIHdpZHRoPSI3NiIgaGVpZ2h0PSIxNCIgcng9IjciIHRyYW5zZm9ybT0icm90YXRlKDYgNTggODEpIiBmaWxsPSIjZTA1YTJiIi8+CiAgICA8L3N2Zz4=", "cut_paupiette": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iMzIiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSIyNCIgZmlsbD0iI2M5YTk3YyIvPgogICAgICAgIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjE0IiBmaWxsPSIjN2E5ZTZiIi8+CiAgICAgICAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNiIgZmlsbD0iI2UwNWEyYiIvPgogICAgICAgIDxsaW5lIHgxPSIyMiIgeTE9IjYwIiB4Mj0iOTgiIHkyPSI2MCIgc3Ryb2tlPSIjMmQzNTNjIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPgogICAgPC9zdmc+", "cut_delice": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTI0IDcyIEMyNCA0NCA0OCAzNCA3NCAzOCBDOTAgNDAgOTYgNTIgOTYgNjQgQzk2IDc2IDgwIDg0IDYwIDg0IFoiIGZpbGw9IiNmNWVmZTYiLz4KICAgICAgICA8cGF0aCBkPSJNMjQgNzIgQzQwIDYyIDY2IDU2IDk2IDY0IEM5NiA3NiA4MCA4NCA2MCA4NCBaIiBmaWxsPSIjYzlhOTdjIi8+CiAgICAgICAgPHBhdGggZD0iTTM2IDU2IFE2MCA0NCA4MiA1NCIgc3Ryb2tlPSIjNGY4NmE2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPC9zdmc+", "cut_butterfly": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTYwIDI4IEM0NCAyNCAyMCAzOCAyMiA2MCBDMjQgODIgNDQgOTIgNjAgODYgQzc2IDkyIDk2IDgyIDk4IDYwIEMxMDAgMzggNzYgMjQgNjAgMjggWiIgZmlsbD0iI2UwNWEyYiIvPgogICAgICAgIDxwYXRoIGQ9Ik02MCAyOCBDNzYgMjQgMTAwIDM4IDk4IDYwIEM5NiA4MiA3NiA5MiA2MCA4NiBaIiBmaWxsPSIjYjUzZTE2Ii8+CiAgICAgICAgPGxpbmUgeDE9IjYwIiB5MT0iMzAiIHgyPSI2MCIgeTI9Ijg1IiBzdHJva2U9IiNmNWVmZTYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0Ii8+CiAgICA8L3N2Zz4=", "cut_indian": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTI0IDM4IEg5NiBWNTggSDI0IFoiIGZpbGw9IiMyZDM1M2MiLz4KICAgICAgICA8cGF0aCBkPSJNMjQgNTggSDk2IEw4NCA4NCBIMzYgWiIgZmlsbD0iI2UwNWEyYiIvPgogICAgICAgIDxyZWN0IHg9IjI0IiB5PSI1NCIgd2lkdGg9IjcyIiBoZWlnaHQ9IjYiIGZpbGw9IiNmNGMyNDUiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSIzIiBmaWxsPSIjZjVlZmU2Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iNzIiIGN5PSI3MCIgcj0iNCIgZmlsbD0iI2Y1ZWZlNiIvPgogICAgPC9zdmc+", "cut_saku": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHJlY3QgeD0iMTgiIHk9IjQwIiB3aWR0aD0iODQiIGhlaWdodD0iNDAiIHJ4PSI2IiBmaWxsPSIjYjUzZTE2Ii8+CiAgICAgICAgPHJlY3QgeD0iMTgiIHk9IjQwIiB3aWR0aD0iODQiIGhlaWdodD0iMjAiIHJ4PSI2IiBmaWxsPSIjZTA1YTJiIi8+CiAgICAgICAgPHBhdGggZD0iTTM0IDQwIEwyNiA4MCBNNTIgNDAgTDQ0IDgwIE03MCA0MCBMNjIgODAgTTg4IDQwIEw4MCA4MCIgc3Ryb2tlPSIjZjVlZmU2IiBzdHJva2Utd2lkdGg9IjIuOCIvPgogICAgPC9zdmc+", "cut_kama": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZmlsbD0ibm9uZSI+CiAgICAgICAgPHBhdGggZD0iTTI0IDQ0IEMzNiAyOCA3NCAyOCA5MiA1MiBMNzQgODggQzUyIDg2IDMwIDcyIDI0IDQ0IFoiIGZpbGw9IiMyZDM1M2MiLz4KICAgICAgICA8cGF0aCBkPSJNMzYgNDggQzQ2IDM4IDcyIDQwIDgyIDU2IEw3MCA3OCBDNTQgNzYgNDAgNjYgMzYgNDggWiIgZmlsbD0iI2Y0YzI0NSIvPgogICAgICAgIDxwYXRoIGQ9Ik00NiA1NiBMNjggNjQgTTQyIDY0IEw2MiA3MiIgc3Ryb2tlPSIjZTA1YTJiIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPC9zdmc+"};
+/* ===== 1. Classification Tree ===== */
+const TREE_DATA = {
+  t: "Seafood",
+  ch: [
+    {
+      t: "Fin Fish", s: "Vertebrates (bones)", c: "#0d6575",
+      ch: [
+        { t: "Round Fish", ch: ["Salmon", "Tuna", "Snapper", "Kingfish", "Rohu"] },
+        { t: "Flat Fish", ch: ["Sole", "Halibut", "Flounder", "Turbot"] },
+        { t: "Lean / White (<2% fat)", ch: ["Cod", "Sea Bass", "Pomfret", "Tilapia"] },
+        { t: "Oily / Fatty (>5% fat)", ch: ["Mackerel", "Sardines", "Hilsa", "Herring"] }
+      ]
+    },
+    {
+      t: "Shellfish", s: "Invertebrates", c: "#d65432",
+      ch: [
+        { t: "Crustaceans", ch: ["Prawns", "Lobster", "Crab", "Langoustine"] },
+        { t: "Bivalves", ch: ["Oysters", "Mussels", "Clams", "Scallops"] },
+        { t: "Univalves", ch: ["Abalone", "Conch", "Whelks"] },
+        { t: "Cephalopods", ch: ["Squid", "Octopus", "Cuttlefish"] }
+      ]
+    }
+  ]
+};
+
+function renderTree(root) {
+  const grp = (m, c) => `<span class="n l" style="--c:${c};width:176px">${m.t}${m.ch && m.ch.length ? `<small>${m.ch.join(" · ")}</small>` : ""}</span>`;
+  const l1 = root.ch.map(n => `<li><span class="n g" style="--c:${n.c}">${n.t}${n.s ? `<small style="color:#fffc">${n.s}</small>` : ""}</span>${n.ch && n.ch.length ? `<div class="lv">${n.ch.map(m => grp(m, n.c)).join("")}</div>` : ""}</li>`).join("");
+  return `<ul><li><span class="n r">${root.t}</span><ul>${l1}</ul></li></ul>`;
+}
+document.getElementById("sfTree").innerHTML = renderTree(TREE_DATA);
+
+/* ===== 2. Category Specification Cards ===== */
+const CATEGORIES = [
+  {
+    id: "round", c: "#0d6575", icon: ICONS.round_fish,
+    t: "Round Fish (Fin Fish)", sub: "Symmetrical body · 2 fillets · Backbone down the centre",
+    spec: "Swim actively in open water with one eye on each side of the head and an oval or round cross-section. Yield two boneless fillets (one from each side of the spine) or cross-section steaks (darnes).",
+    flesh: "Ranges from delicate flaky white (snapper, cod, sea bass) to firm, meaty steaks (tuna, kingfish/surmai, salmon).",
+    ex: "Salmon, tuna, snapper, kingfish (surmai), mackerel, cod, rohu, trout.",
+    yield: "~45–55% fillet yield"
+  },
+  {
+    id: "flat", c: "#a67c52", icon: ICONS.flat_fish,
+    t: "Flat Fish (Fin Fish)", sub: "Asymmetrical bottom-dweller · 4 fillets · Both eyes on top",
+    spec: "Live flat on the seabed with dark camouflaged skin on top (where both eyes sit) and pale white skin underneath. Yield four fillets — two thicker top fillets and two thinner bottom fillets.",
+    flesh: "Almost always lean, snow-white, ultra-delicate, and sweet with very low fat (<2%). Needs gentle heat and minimal handling.",
+    ex: "Dover sole, flounder, plaice, halibut, turbot, brill.",
+    yield: "~40–50% fillet yield"
+  },
+  {
+    id: "oily", c: "#e05a2b", icon: ICONS.oily_fish,
+    t: "Lean vs. Oily Fish (Fat Classification)", sub: "Lean (<2% fat) · Medium (2–5%) · Oily (>5% fat)",
+    spec: "Lean white fish store fat mainly in their liver, leaving the muscle pale, mild, and quick to dry out. Oily fish distribute omega-3-rich oils throughout their flesh, giving darker colour, fuller flavour, and natural moisture.",
+    flesh: "Lean fish love poaching, steaming, and butter sauces; oily fish shine on the grill, in smoke, cured, or paired with sharp spice and citrus.",
+    ex: "Lean: Cod, sole, pomfret, tilapia. Medium: Trout, sea bream. Oily: Salmon, mackerel, sardines, hilsa, tuna.",
+    yield: "Fat drives cooking method"
+  },
+  {
+    id: "crust", c: "#d65432", icon: ICONS.crustacean,
+    t: "Crustaceans (Shellfish)", sub: "Jointed exoskeleton · Segmented body · Sweet firm meat",
+    spec: "Protected by a hard chitin shell with jointed legs and claws. Their shells contain astaxanthin — a pigment bound to protein that turns vivid coral-orange the moment heat hits it.",
+    flesh: "Sweet, firm, snappy texture. Cook quickly until just opaque; overcooking turns them tough and rubbery. Always save shells and heads for rich bisques and stocks.",
+    ex: "Prawns / shrimp, lobster, mud & blue crab, crayfish, langoustine.",
+    yield: "Cook fast · Use shells for stock"
+  },
+  {
+    id: "bivalve", c: "#2d353c", icon: ICONS.bivalve,
+    t: "Bivalve Molluscs (Shellfish)", sub: "Two hinged shells · Filter feeders · Briny liquor",
+    spec: "Enclosed in two hinged shells held shut by strong adductor muscles. Must be bought alive (shells tightly closed, or closing when tapped) and purged of grit before cooking.",
+    flesh: "Plump, tender, ocean-sweet meat bathed in natural salty liquor. Oysters and scallops can be eaten raw when pristine; mussels and clams steam open in 3–5 minutes.",
+    ex: "Oysters, mussels, clams, cockles, sea scallops.",
+    yield: "Discard dead open shells"
+  },
+  {
+    id: "univalve", c: "#c98a1c", icon: ICONS.univalve,
+    t: "Univalves / Gastropods (Shellfish)", sub: "Single spiral shell · Muscular foot · Rich chew",
+    spec: "Possess a single shell (often spiral or ear-shaped) and a dense, muscular foot used to cling to rocks.",
+    flesh: "Firm, dense, and sweet. Requires either physical tenderising (pounding) plus a 30-second flash sear, or long gentle braising to relax the tough muscle.",
+    ex: "Abalone, conch, whelks, periwinkles, sea snails.",
+    yield: "Flash-sear or slow-braise"
+  },
+  {
+    id: "ceph", c: "#b53e16", icon: ICONS.cephalopod,
+    t: "Cephalopods (Shellfish)", sub: "Soft-bodied · Tentacles & mantle · Internal pen/cuttlebone",
+    spec: "Lack an outer shell; instead have a soft muscular mantle (tube), arms/tentacles, a beak, and an ink sac (prized for black pasta and risotto).",
+    flesh: "Mild, slightly sweet, and elastic. Obey the golden timing rule: flash-cook under 2 minutes (calamari rings, grilled squid) OR slow-braise 45–90 minutes (tender octopus stew).",
+    ex: "Squid (calamari), octopus, cuttlefish.",
+    yield: "<2 min OR 45–90 min"
+  }
+];
+
+document.getElementById("catCards").innerHTML = CATEGORIES.map((x, idx) => `
+  <details class="card-det" style="--c:${x.c}"${idx === 0 ? " open" : ""}>
+    <summary>
+      <img src="${x.icon}" alt="${x.t}">
+      <span>${x.t}<small>${x.sub}</small></span>
+    </summary>
+    <div class="body">
+      <p><strong>Specifications:</strong> ${x.spec}</p>
+      <p><strong>Flesh &amp; Handling:</strong> ${x.flesh}</p>
+      <p><strong>Examples:</strong> ${x.ex}</p>
+      <div class="meta-row"><span><b>Key Note:</b> ${x.yield}</span></div>
+    </div>
+  </details>
+`).join("");
+
+/* ===== 3. Interactive Fish Cuts Map + 14 Illustrated Cuts ===== */
+const CUT_MAP_DATA = {
+  supreme: {
+    name: "Suprême", badge: "Classic French / Fine Dining",
+    desc: "A prime, thick, boneless portion sliced on a slight diagonal from the thickest dorsal part of a large fillet (often skin-on). The diagonal cut increases surface area for even cooking and elegant plating.",
+    fish: "Salmon, sea bass, halibut, cod, turbot.",
+    method: "Pan-searing (crispy skin), gentle poaching, or baking."
+  },
+  darne: {
+    name: "Darne (Steak)", badge: "International & Coastal Indian",
+    desc: "A cross-sectional slice cut straight through a whole round fish (2–3 cm thick) with the central backbone and skin intact. The bone adds flavour and keeps the steak from falling apart.",
+    fish: "Kingfish (surmai), salmon, tuna, swordfish, rohu.",
+    method: "Grilling, shallow/rava frying, tandoor, and hearty curries."
+  },
+  pave: {
+    name: "Pavé", badge: "Modern Western",
+    desc: "French for 'cobblestone' — a thick, neat square or rectangular boneless block trimmed from the centre of a large fillet so every millimetre cooks at the exact same speed.",
+    fish: "Salmon, cod loin, tuna, halibut, sea bass.",
+    method: "High-heat pan-searing with butter basting, or oven-roasting."
+  },
+  goujon: {
+    name: "Tail & Goujon", badge: "International",
+    desc: "The thinner tail end of a fillet cooks faster than the loin, making it ideal for slicing into slender finger-length strips called goujons (about 6–8 cm long) or smaller goujonettes.",
+    fish: "Sole, cod, haddock, bhetki, plaice.",
+    method: "Crumbing or battering and deep-frying; served with tartare sauce."
+  },
+  kama: {
+    name: "Kama (Fish Collar)", badge: "Japanese / Asian",
+    desc: "The curved bone-in collar located directly behind the gills and pectoral fin. Richly marbled with natural fat and collagen, it is considered the juiciest cut on the entire fish.",
+    fish: "Yellowtail (hamachi), salmon, tuna, sea bream.",
+    method: "Salt-grilling (shioyaki) or broiling until skin blisters."
+  },
+  gada: {
+    name: "Gada (Dorsal Back Cut)", badge: "Indian Regional (Bengali / East)",
+    desc: "The thick, meaty upper-back portion of a river or coastal steak (separated from the belly). Firm, mildly sweet, and holds its structure cleanly in simmered gravies.",
+    fish: "Rohu, catla, hilsa (ilish), bhetki.",
+    method: "Mustard curries (shorshe), tomato-onion jhol, or shallow pan-frying."
+  },
+  peti: {
+    name: "Peti (Belly Cut)", badge: "Indian Regional (Bengali / East)",
+    desc: "The prized lower belly cut — thinner, richly marbled with sweet fat, and virtually free of fine dorsal pin bones (having only large rib bones that slip away easily).",
+    fish: "Rohu, catla, hilsa, salmon belly (harasu in Japan).",
+    method: "Slow-simmered curries, pan-frying, or grilling."
+  }
+};
+
+function showCutZone(key) {
+  const d = CUT_MAP_DATA[key];
+  if (!d) return;
+  document.querySelectorAll(".cut-zone").forEach(z => z.classList.toggle("active", z.dataset.cut === key));
+  document.getElementById("cutPanel").innerHTML = `
+    <span class="badge">${d.badge}</span>
+    <h3>${d.name}</h3>
+    <p>${d.desc}</p>
+    <p><strong>Best Fish:</strong> ${d.fish}</p>
+    <p><strong>Ideal Methods:</strong> ${d.method}</p>
+    <div class="cut-btns">
+      ${Object.keys(CUT_MAP_DATA).map(k => `<button type="button" class="${k === key ? "on" : ""}" data-ck="${k}">${CUT_MAP_DATA[k].name.split(" ")[0]}</button>`).join("")}
+    </div>
+  `;
+  document.querySelectorAll("#cutPanel [data-ck]").forEach(b => b.addEventListener("click", () => showCutZone(b.dataset.ck)));
+}
+document.querySelectorAll(".cut-zone").forEach(z => z.addEventListener("click", () => showCutZone(z.dataset.cut)));
+showCutZone("supreme");
+
+const CUTS = [
+  { g:"intl", c:"#0d6575", icon:ICONS.cut_whole, n:"Whole / Round", sub:"Intact fish · Scaled & gutted", desc:"Sold and cooked completely intact (with head, tail, and bones) after scaling and gutting. Bones and skin protect delicate moisture.", best:"Steaming (Cantonese style), salt-crust baking, charcoal grilling, tandoori pomfret." },
+  { g:"intl", c:"#4f86a6", icon:ICONS.cut_dressed, n:"Drawn & Pan-Dressed", sub:"Gutted · Fins, head & tail optionally trimmed", desc:"'Drawn' means only the entrails are removed; 'Pan-dressed' also removes scales, fins, and usually head and tail so the whole fish fits neatly into a skillet or roasting tray.", best:"Whole pan-frying, roasting, stuffing and baking." },
+  { g:"intl", c:"#e05a2b", icon:ICONS.cut_fillet, n:"Fillet", sub:"Boneless side cut parallel to the spine", desc:"The flesh sliced cleanly off the backbone from head to tail, pin-boned and offered skin-on or skinless. Round fish yield 2 fillets; flatfish yield 4.", best:"Pan-searing, baking, poaching, battering, en papillote." },
+  { g:"intl", c:"#d65432", icon:ICONS.cut_supreme, n:"Suprême", sub:"Prime diagonal boneless portion", desc:"A slanted, uniform boneless cut taken from the thickest prime section of a large fillet. Classic centrepiece portion in French and international fine dining.", best:"Crispy-skin pan-searing, gentle butter poaching, oven finishing." },
+  { g:"intl", c:"#2d353c", icon:ICONS.cut_darne, n:"Darne (Round-Fish Steak)", sub:"Bone-in cross-section slice of a round fish", desc:"A 2–3 cm thick cross-section cut straight through the backbone of a round fish (like salmon, tuna, or kingfish). Retains natural juices and holds shape under high heat.", best:"Grilling, pan-frying, roasting, simmering in curries." },
+  { g:"intl", c:"#566c74", icon:ICONS.cut_troncon, n:"Tronçon (Flatfish Steak)", sub:"Bone-in cross-section slice of a large flatfish", desc:"The flatfish equivalent of a darne — a thick bone-in cross-section cut from large flatfish such as turbot or halibut. Prized for gelatin-rich flavour around the bone.", best:"Poaching, braising, or gentle oven-roasting on the bone." },
+  { g:"intl", c:"#c98a1c", icon:ICONS.cut_pave, n:"Pavé", sub:"Thick square or rectangular boneless block", desc:"Trimmed from the deepest centre of a thick fillet into a crisp geometric block of uniform thickness so the exterior sears golden while the interior stays translucent or just flaky.", best:"Pan-searing, sous-vide, butter-basting." },
+  { g:"intl", c:"#e39a1c", icon:ICONS.cut_goujon, n:"Goujon & Goujonette", sub:"Slender finger-length strips (~6–8 cm)", desc:"Neat diagonal strips sliced from thin fillets (sole, plaice, cod, bhetki). Smaller bite-sized versions are called goujonettes.", best:"Flour-egg-breadcrumb coating or light batter, then crisp deep-frying." },
+  { g:"intl", c:"#277a4b", icon:ICONS.cut_paupiette, n:"Paupiette", sub:"Thin fillet stuffed & rolled into a cylinder", desc:"A thin flatfish fillet (such as sole) spread with a delicate fish mousse, herb stuffing, or prawns, rolled neatly into a barrel, and secured.", best:"Gentle poaching in white wine fumet or steaming." },
+  { g:"intl", c:"#4f86a6", icon:ICONS.cut_delice, n:"Délice", sub:"Neatly folded flatfish fillet", desc:"A trimmed flatfish fillet folded over itself (skin side inward) into a tidy, plump parcel so the thin tail tip doesn't overcook before the thicker end.", best:"Poaching in court-bouillon or baking under a light velouté." },
+  { g:"intl", c:"#b53e16", icon:ICONS.cut_butterfly, n:"Butterfly / Canoe Cut", sub:"Both fillets joined, backbone removed", desc:"The fish is split open and the central spine removed while leaving both fillets attached along the back or belly — opening flat like a book.", best:"Stuffing and baking, grilling whole-style without bones, Indian tandoor." },
+  { g:"indian", c:"#d65432", icon:ICONS.cut_indian, n:"Gada, Peti & Tikka Cuts", sub:"Indian Regional · Curries, coastal fry & tandoor", desc:"In Bengali and East Indian kitchens, round steaks are divided into Gada (meaty dorsal back) and Peti (fatty, sweet belly). Along the Konkan/Goan coast, Surmai ring steaks are sliced thin for rava fry, while firm boneless fillets (bhetki, sole, kingfish) are cubed into 4 cm Tikka chunks.", best:"Gada/Peti: mustard & tomato curries. Ring steaks: shallow rava fry. Cubes: tandoor & masala." },
+  { g:"asian", c:"#b53e16", icon:ICONS.cut_saku, n:"Saku Block, Hira-zukuri & Usu-zukuri", sub:"Japanese Sashimi Precision Cuts", desc:"A Saku is a trimmed, boneless rectangular loin block ready for slicing. From it, chefs slice Hira-zukuri (classic ~1 cm rectangular sashimi slices for tuna/salmon) or Usu-zukuri (paper-thin translucent slices for firm white fish like sea bream or flounder).", best:"Raw sashimi, nigiri sushi, crudo, and tataki." },
+  { g:"asian", c:"#e39a1c", icon:ICONS.cut_kama, n:"Kama (Fish Collar)", sub:"Japanese / Asian · Rich fatty collar behind gills", desc:"The bone-in section just behind the head and pectoral fin. Rich in intramuscular fat and flavourful bone marrow, it stays succulent under intense dry heat.", best:"Simple sea-salt grilling (shioyaki) or broiling with grated daikon and ponzu." }
+];
+
+function renderCuts(filter) {
+  const list = filter === "all" ? CUTS : CUTS.filter(x => x.g === filter);
+  document.getElementById("cutCards").innerHTML = list.map(x => `
+    <details class="card-det" style="--c:${x.c}">
+      <summary>
+        <img src="${x.icon}" alt="${x.n}">
+        <span>${x.n}<small>${x.sub}</small></span>
+      </summary>
+      <div class="body">
+        <p>${x.desc}</p>
+        <div class="meta-row"><span><b>Best Methods:</b> ${x.best}</span></div>
+      </div>
+    </details>
+  `).join("");
+}
+renderCuts("all");
+document.querySelectorAll("#cutFilters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#cutFilters button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  renderCuts(b.dataset.f);
+}));
+
+/* ===== 4. Interactive Cooking Method Matcher & Method Cards ===== */
+const MATCHER = [
+  {
+    k: "Delicate White Fillets", ex: "Sole, flounder, cod, pomfret fillets",
+    best: "Poaching, Steaming, En Papillote, Gentle Pan-Sauté (meunière)",
+    form: "Boneless fillets, délices, or paupiettes (or whole if steaming)",
+    temp: "56–60°C core — pull as soon as flesh turns opaque and flakes gently",
+    avoid: "High-heat open grilling (delicate flakes fall straight through the grates)"
+  },
+  {
+    k: "Firm / Meaty Fish", ex: "Kingfish (surmai), tuna, swordfish, monkfish, bhetki",
+    best: "Grilling, Tandoor, Pan-Searing, Shallow Frying, Curries & Stews",
+    form: "Darnes (steaks), pavés, suprêmes, or boneless tikka cubes",
+    temp: "Tuna: 45–50°C (seared rare) · White meaty fish: 58–62°C",
+    avoid: "Overcooking past 65°C — dense steaks turn dry like overdone chicken"
+  },
+  {
+    k: "Oily / Fatty Fish", ex: "Salmon, mackerel, sardines, hilsa (ilish), herring",
+    best: "Grilling, Pan-Searing (crispy skin), Baking, Smoking, Mustard Curries",
+    form: "Skin-on fillets, suprêmes, steaks (gada/peti), or whole (sardines/mackerel)",
+    temp: "50–54°C for silky salmon · 60°C for mackerel/hilsa",
+    avoid: "Deep heavy cream sauces without acid — oily fish needs brightness"
+  },
+  {
+    k: "Crustaceans", ex: "Prawns, shrimp, lobster, crab",
+    best: "Quick Sautéing, Grilling, Steaming, Poaching in butter, Curries",
+    form: "Shell-on for grilling/curries (more flavour); peeled & deveined for quick stir-fry",
+    temp: "60–63°C — curl into a loose 'C' shape (a tight 'O' means overcooked)",
+    avoid: "Boiling hard for long periods — turns sweet flesh bouncy and dry"
+  },
+  {
+    k: "Bivalves", ex: "Oysters, mussels, clams, scallops",
+    best: "Steaming in wine/broth (mussels/clams); High-heat 90-sec sear (scallops); Raw/baked (oysters)",
+    form: "Live in shell (bivalves) or patted bone-dry shucked (scallops)",
+    temp: "Stop the moment shells pop open (3–5 min); scallops translucent at centre",
+    avoid: "Simmering after shells open — meat shrinks and turns chewy"
+  },
+  {
+    k: "Cephalopods", ex: "Squid (calamari), octopus, cuttlefish",
+    best: "Flash-fry or blazing grill (<2 min) OR slow braise/stew (45–90 min)",
+    form: "Rings & scored tubes (squid); whole tentacles braised then charred (octopus)",
+    temp: "Quick sear OR tender fork-pierce after long braise",
+    avoid: "Cooking for 5–20 minutes — the exact danger zone where collagen tightens into rubber"
+  }
+];
+
+function renderMatch(idx) {
+  const m = MATCHER[idx];
+  document.querySelectorAll("#matchBtns button").forEach((b, i) => b.classList.toggle("on", i === idx));
+  document.getElementById("matchOut").innerHTML = `
+    <div class="m-card"><h4>Ideal Methods</h4><p>${m.best}</p></div>
+    <div class="m-card"><h4>Whole vs. Cut</h4><p>${m.form}</p></div>
+    <div class="m-card"><h4>Doneness Cue</h4><p>${m.temp}</p></div>
+    <div class="m-card"><h4 style="color:var(--coral)">What to Avoid</h4><p>${m.avoid}</p></div>
+  `;
+}
+document.getElementById("matchBtns").innerHTML = MATCHER.map((m, i) => `<button type="button" data-mi="${i}">${m.k}</button>`).join("");
+document.querySelectorAll("#matchBtns button").forEach(b => b.addEventListener("click", () => renderMatch(+b.dataset.mi)));
+renderMatch(0);
+
+const METHODS = [
+  { c:"#4f86a6", n:"Poaching", sub:"Moist heat · 70–80°C · Never boiling", p:"Submerging fish gently in aromatic liquid — classic French court-bouillon (water, white wine, vinegar, aromatics), milk, olive oil (confit), or light coconut broth. Because the liquid never bubbles aggressively, fragile fillets stay velvety and intact.", best:"Sole, halibut, salmon, cod, paupiettes, délices." },
+  { c:"#0d6575", n:"Steaming & En Papillote", sub:"Moist heat · 100°C vapour · Clean & pure", p:"Cooks seafood with indirect steam inside a bamboo steamer, perforated rack, or a sealed parchment/banana-leaf parcel (en papillote / Parsi Patrani Macchi). Locks in natural moisture and aroma with little to no added fat.", best:"Whole sea bass, pomfret, snapper, mussels, clams, delicate fillets." },
+  { c:"#e05a2b", n:"Pan-Searing & Sautéing", sub:"Dry heat + little fat · Crisp skin & golden crust", p:"Start skin-side down in a hot pan with high-smoke-point oil, pressing gently for 20 seconds so the skin stays flat and crisps. Flip only for the final 1–2 minutes, optionally basting with foaming butter, garlic, and thyme (arroser).", best:"Skin-on fillets, pavés, suprêmes, sea scallops, prawns." },
+  { c:"#b53e16", n:"Grilling, Broiling & Tandoor", sub:"High radiant heat · Smoky char", p:"Direct intense heat over charcoal, gas grates, or inside a clay tandoor creates smoky caramelisation. Oil the fish and grates well; use firm cuts or whole scored fish so meat does not crumble.", best:"Kingfish (surmai) steaks, salmon, tuna, swordfish, whole pomfret, tiger prawns, lobster tails, braised octopus." },
+  { c:"#c98a1c", n:"Baking & Roasting", sub:"Dry oven heat · 180–210°C · Hands-off", p:"Ideal for whole fish (stuffed with herbs or encased in a salt crust that traps steam) and thick fillets topped with herb crumbs or miso glaze. Even surround-heat prevents scorching.", best:"Whole snapper, sea bream, trout, thick cod loins, baked oysters." },
+  { c:"#e39a1c", n:"Deep-Frying & Shallow-Frying", sub:"Hot oil · 175–190°C · Crisp exterior, steamed interior", p:"A protective coating — beer batter, tempura, panko, or spiced semolina (Indian rava fry) — shields delicate fish from direct oil while creating a shattering crust in 2–4 minutes.", best:"Cod, haddock, bhetki goujons, calamari rings, prawns, surmai & bombil (shallow rava fry)." },
+  { c:"#277a4b", n:"Simmering, Braising & Currying", sub:"Gentle liquid heat · Deeply flavoured sauces", p:"Simmer the sauce or curry base first to develop full spice and aroma, then slip the seafood in only during the final 4–8 minutes so it absorbs flavour without disintegrating.", best:"Rohu, hilsa, kingfish steaks, crab, prawns, monkfish, octopus (long braise)." }
+];
+
+document.getElementById("methodCards").innerHTML = METHODS.map(m => `
+  <details class="card-det" style="--c:${m.c}">
+    <summary><span>${m.n}<small>${m.sub}</small></span></summary>
+    <div class="body">
+      <p>${m.p}</p>
+      <div class="meta-row"><span><b>Best For:</b> ${m.best}</span></div>
+    </div>
+  </details>
+`).join("");
+
+/* ===== 5. Raw Preparations ===== */
+const RAW_PREPS = [
+  { c:"#b53e16", n:"Sashimi & Sushi (Japan)", sub:"Pure raw precision slices", p:"Ultra-fresh, parasite-controlled saltwater fish sliced cleanly with a single pull of a long yanagiba knife to avoid bruising cell walls. Served plain (sashimi) or over vinegared rice (nigiri) with soy, wasabi, and pickled ginger.", ex:"Bluefin tuna (maguro), salmon (sake), yellowtail (hamachi), sea bream (tai), scallop (hotate)." },
+  { c:"#0d6575", n:"Ceviche & Tiradito (Peru / Latin America)", sub:"Acid-denatured ('cooked' by citrus)", p:"Fresh firm white fish or shellfish tossed in fresh lime or bitter orange juice (leche de tigre) with chilli, red onion, and coriander. Citric acid denatures surface proteins in minutes, turning the fish opaque and firm without heat.", ex:"Sea bass, snapper, halibut, mahi-mahi, prawns, scallops." },
+  { c:"#4f86a6", n:"Crudo & Carpaccio (Italy)", sub:"Raw fish dressed with olive oil & citrus", p:"Literally 'raw' — pristine fish sliced thin and dressed moments before serving with fruity extra-virgin olive oil, flaky sea salt, lemon or orange zest, and capers or fennel.", ex:"Sea bream, amberjack, tuna, scallops, sweet red prawns." },
+  { c:"#e39a1c", n:"Poke (Hawaii) & Tartare (France)", sub:"Cubed or finely diced raw fish", p:"Hawaiian poke marinates cubed raw tuna or salmon in soy, toasted sesame oil, green onion, and seaweed. French tartare finely hand-dices raw fish and folds it with shallots, capers, chives, lemon, and olive oil.", ex:"Yellowfin tuna (ahi), salmon, sea bass." },
+  { c:"#2d353c", n:"Tataki (Japan)", sub:"Flash-seared outside, raw inside", p:"A firm loin block is seared for just 15–30 seconds per side over blazing flame or charcoal, then immediately chilled in ice water and sliced — combining smoky crust with cool raw silkiness.", ex:"Bonito (katsuo), tuna, salmon." }
+];
+
+document.getElementById("rawCards").innerHTML = RAW_PREPS.map(r => `
+  <details class="card-det" style="--c:${r.c}">
+    <summary><span>${r.n}<small>${r.sub}</small></span></summary>
+    <div class="body">
+      <p>${r.p}</p>
+      <div class="meta-row"><span><b>Typical Species:</b> ${r.ex}</span></div>
+    </div>
+  </details>
+`).join("");
+
+/* ===== 6. Curing Methods ===== */
+const CURING = [
+  { c:"#2d353c", n:"Dry Salt Curing", sub:"Heavy salt · Moisture extraction & firming", p:"Packing fish in coarse salt draws out free water through osmosis, halting spoilage bacteria and intensifying savoury depth. Heavy-salted fish (like Portuguese bacalhau or salted mackerel) is soaked in cold water before cooking.", ex:"Salt cod (bacalhau), salted mackerel, cured anchovies." },
+  { c:"#e05a2b", n:"Salt-Sugar Curing (Gravlax)", sub:"Nordic cure · Silky, sliceable, ready-to-eat", p:"A balanced rub of coarse salt, sugar, crushed black pepper, and fresh dill (plus optional citrus zest or aquavit) cures salmon under light weight in the fridge for 24–48 hours. Sugar softens saltiness and keeps the texture supple.", ex:"Salmon gravlax, cured ocean trout." },
+  { c:"#4f86a6", n:"Wet Brining", sub:"5–10% salt solution · 15–45 min", p:"A brief soak in chilled salted water before smoking, grilling, or roasting. Seasons the flesh evenly right through and dissolves surface myosin proteins so far less white albumin leaks out during cooking.", ex:"Salmon fillets before roasting, trout before smoking, prawns." },
+  { c:"#0d6575", n:"Cold Smoking (<30°C)", sub:"Cured first, then infused with cool wood smoke", p:"Fish is salt-cured, air-dried until tacky (forming a 'pellicle' that catches smoke), and exposed to cool smoke from oak, alder, or applewood without cooking the proteins. Result is silky, glossy, and translucent.", ex:"Smoked salmon (lox / Scottish smoked salmon), cold-smoked halibut." },
+  { c:"#b53e16", n:"Hot Smoking (65–85°C)", sub:"Cured & fully cooked by warm smoke", p:"Combines brining with warm smoke that cooks the fish all the way through. The flesh becomes opaque, flaky, deeply smoky, and ready to eat straight from the smoker.", ex:"Hot-smoked mackerel, kippers (herring), smoked trout, haddock." },
+  { c:"#277a4b", n:"Acid Curing & Pickling", sub:"Vinegar or citrus · Low pH preservation", p:"Fish is first lightly salted, then immersed in vinegar, spices, and aromatics. Low acidity firms the proteins, neutralises fishy odours, and gives a bright tangy snap.", ex:"Spanish boquerones (anchovies in vinegar), Nordic pickled herring, Japanese shime saba (vinegar-cured mackerel)." },
+  { c:"#c98a1c", n:"Sun-Drying & Fermentation", sub:"Ancient preservation · Concentrated umami", p:"Air- and sun-drying removes nearly all moisture for months-long storage (stockfish, Indian dried bombil/Bombay duck, dry prawns/sukat). Salting and fermenting small fish for months creates liquid umami gold — Asian fish sauce (nuoc mam / nam pla) and shrimp paste.", ex:"Dried Bombay duck (bombil), stockfish, anchovy fish sauce, belacan." }
+];
+
+document.getElementById("curingCards").innerHTML = CURING.map(c => `
+  <details class="card-det" style="--c:${c.c}">
+    <summary><span>${c.n}<small>${c.sub}</small></span></summary>
+    <div class="body">
+      <p>${c.p}</p>
+      <div class="meta-row"><span><b>Classic Examples:</b> ${c.ex}</span></div>
+    </div>
+  </details>
+`).join("");
+
+/* ===== 7. Fish Eggs (Roe & Caviar) ===== */
+const ROES = [
+  { n:"Caviar (Sturgeon Roe)", sub:"Beluga · Osetra · Sevruga", col:"#2a2d30", cond:"Raw & lightly salted (Malossol) · Serve ice-cold", desc:"True caviar comes solely from sturgeon. Glossy dark pearls with a buttery, nutty, oceanic pop. Serve chilled on mother-of-pearl, horn, or glass spoons — never heat it and avoid reactive silver/steel spoons that impart a metallic taste." },
+  { n:"Ikura (Salmon Roe)", sub:"Large translucent orange pearls", col:"#e85a2a", cond:"Cured raw in brine/soy · Serve chilled", desc:"Plump, jewel-like orange eggs that burst with rich, briny sweetness. Spoon chilled over sushi, rice bowls, blinis with crème fraîche, or as a finishing garnish on butter-poached fish." },
+  { n:"Tobiko & Masago", sub:"Flying fish roe & Capelin roe", col:"#f08c24", cond:"Lightly cured raw · Serve chilled as garnish", desc:"Tiny, vibrant orange-red pearls prized for their crisp crunch rather than heavy flavour (tobiko is slightly larger and crunchier than masago). Often infused with wasabi, yuzu, or squid ink for sushi rolls and canapés." },
+  { n:"Bottarga", sub:"Cured, pressed & dried mullet or tuna roe sac", col:"#c97a28", cond:"Dry-cured solid block · Grate raw or slice thinly", desc:"Mediterranean 'sea gold' — whole roe sacs salted, pressed flat, and sun-dried into a firm amber block. Shave paper-thin with lemon and olive oil, or grate finely over warm pasta and risotto (never boil it)." },
+  { n:"Tarama (Cod / Carp Roe)", sub:"Salted or lightly smoked pale pink roe", col:"#e39892", cond:"Salted/smoked · Whipped cold or lightly seared", desc:"Mild, creamy roe traditionally whipped with olive oil, lemon juice, and bread/potato into Greek taramosalata dip, or sliced and gently pan-seared in butter." },
+  { n:"Macher Dim (Indian Fish Roe)", sub:"Hilsa (Ilish) or Rohu roe sacs", col:"#d99b26", cond:"Must be cooked · Spiced, fried, or curried", desc:"Freshwater and migratory roe sacs are never eaten raw. In Bengali and coastal Indian kitchens, they are mixed with onion, green chilli, turmeric, and gram flour to make crisp fritters (macher dimer bora) or simmered gently in mustard curries." }
+];
+
+document.getElementById("roeGrid").innerHTML = ROES.map(r => `
+  <div class="roe-card">
+    <div class="roe-head">
+      <span class="roe-dot" style="background:${r.col}"></span>
+      <div><h3>${r.n}</h3><small>${r.sub}</small></div>
+    </div>
+    <span class="cond-tag">${r.cond}</span>
+    <p>${r.desc}</p>
+  </div>
+`).join("");
+
+/* ===== 8. Sauce Pairings ===== */
+const SAUCES = [
+  { g:"western", c:"#e39a1c", n:"Beurre Blanc", sub:"Warm French butter & white wine reduction", p:"Cold cubed butter whisked gradually into a reduction of shallots, dry white wine, and vinegar until velvety and glossy. Rich yet bright with acidity — keep warm, never boil or it will split.", pair:"Poached or pan-seared salmon, sea bass, halibut, scallops." },
+  { g:"western", c:"#f4c245", n:"Hollandaise", sub:"Warm egg yolk, clarified butter & lemon emulsion", p:"One of the five French mother sauces: whisked egg yolks gently cooked over warm water and emulsified with melted butter and fresh lemon juice. Luxurious and silky.", pair:"Poached white fish (turbot, cod, sole), steamed asparagus & salmon, lobster." },
+  { g:"western", c:"#277a4b", n:"Sauce Tartare", sub:"Creamy mayonnaise with capers, gherkins & herbs", p:"A cool, tangy mayonnaise enriched with finely chopped capers, cornichons, shallots, parsley, dill, and lemon juice. Cuts cleanly through hot crisp fried batters.", pair:"Deep-fried goujons, fish & chips, calamari rings, crab cakes." },
+  { g:"western", c:"#d65432", n:"Sauce Vierge", sub:"Warm olive oil, tomato, basil & lemon", p:"A light, unheated/gently warmed Mediterranean dressing of diced ripe tomatoes, extra-virgin olive oil, garlic, crushed coriander seed, basil, and lemon juice.", pair:"Grilled or pan-seared sea bass, snapper, cod, swordfish." },
+  { g:"western", c:"#4f86a6", n:"Mignonette", sub:"Cracked pepper, finely minced shallot & vinegar", p:"A sharp, refreshing raw-bar condiment made with red wine or champagne vinegar, finely brunoised shallots, and freshly cracked black pepper.", pair:"Raw oysters on the half shell, chilled clams." },
+  { g:"western", c:"#c9a97c", n:"Velouté de Poisson & Bercy", sub:"Fish fumet thickened with blond roux", p:"A delicate stock-based French sauce made from clear fish fumet thickened with roux; Bercy adds white wine, shallots, butter, and parsley.", pair:"Poached sole, délices, paupiettes, baked fish gratins." },
+  { g:"asian", c:"#2d353c", n:"Ponzu (Japan)", sub:"Citrus-infused soy & dashi", p:"A thin, vibrant sauce blending soy sauce, yuzu or sudachi citrus juice, rice vinegar, and dashi. Adds savoury umami and electric citrus lift without heaviness.", pair:"Sashimi, seared tuna tataki, grilled fish collar (kama), steamed fish." },
+  { g:"asian", c:"#b53e16", n:"Nuoc Cham (Vietnam)", sub:"Fish sauce, lime, palm sugar, garlic & chilli", p:"The quintessential Southeast Asian dipping sauce balancing salty umami, bright lime acidity, gentle sweetness, and fresh chilli heat.", pair:"Grilled whole fish, crispy fried fish, steamed prawns, squid." },
+  { g:"asian", c:"#d65432", n:"Coastal Coconut-Kokum / Tamarind Gravy (India)", sub:"Konkan, Goan & Malabar style", p:"Freshly grated coconut ground with roasted red chillies, coriander seeds, turmeric, and tangy kokum or tamarind. Rich, aromatic, and sharply balanced to complement saltwater fish.", pair:"Kingfish (surmai), pomfret, mackerel (bangda), prawns, crab." },
+  { g:"asian", c:"#e39a1c", n:"Shorshe / Mustard-Poppy Sauce (Bengal)", sub:"Pungent mustard paste, green chilli & mustard oil", p:"Ground yellow and black mustard seeds (often mellowed with poppy seeds or coconut), turmeric, green chillies, and raw mustard oil. Its nasal pungency slices straight through rich oily fish.", pair:"Hilsa (ilish), prawns (chingri), bhetki, rohu." }
+];
+
+function renderSauces(filter) {
+  const list = filter === "all" ? SAUCES : SAUCES.filter(s => s.g === filter);
+  document.getElementById("sauceCards").innerHTML = list.map(s => `
+    <details class="card-det" style="--c:${s.c}">
+      <summary><span>${s.n}<small>${s.sub}</small></span></summary>
+      <div class="body">
+        <p>${s.p}</p>
+        <div class="meta-row"><span><b>Classic Pairing:</b> ${s.pair}</span></div>
+      </div>
+    </details>
+  `).join("");
+}
+renderSauces("all");
+document.querySelectorAll("#sauceFilters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#sauceFilters button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  renderSauces(b.dataset.f);
+}));
+
+/* ===== 9. Drink Table Column Filter ===== */
+document.querySelectorAll("#drinkFilters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#drinkFilters button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  const f = b.dataset.f;
+  document.querySelectorAll("#drinkTable [data-col]").forEach(cell => {
+    cell.style.display = (f === "all" || cell.dataset.col === f) ? "" : "none";
+  });
+}));
+
+/* ===== 10. Glossary ===== */
+const GLOSSARY = [
+  ["Albumin", "A water-soluble white protein in fish muscle that coagulates and oozes out as white curds when cooked too hot or too fast. Light brining and gentle heat prevent it."],
+  ["Anadromous", "Fish that live mostly in the ocean and migrate up freshwater rivers to spawn (e.g., salmon and hilsa/ilish)."],
+  ["Bivalve", "A mollusc with two hinged shells enclosing a soft body — oysters, mussels, clams, and scallops."],
+  ["Cephalopod", "A soft-bodied marine mollusc with tentacles and no outer shell — squid, octopus, and cuttlefish."],
+  ["Court-bouillon", "A quick aromatic poaching liquid made of water, acid (white wine or vinegar), vegetables, and herbs used to poach fish gently."],
+  ["Crustacean", "An aquatic invertebrate with a segmented body, jointed legs, and a hard chitin shell — prawns, lobster, crab, and langoustine."],
+  ["Darne", "A bone-in cross-section steak sliced straight through a round fish (like kingfish or salmon)."],
+  ["Demersal vs. Pelagic", "Demersal fish live near the ocean floor (cod, sole, snapper — usually lean white flesh). Pelagic fish swim in open surface waters (tuna, mackerel, sardines — usually oily and rich)."],
+  ["Deveining", "Removing the dark digestive tract running along the back of a prawn or shrimp for cleaner flavour and appearance."],
+  ["En papillote", "Baking fish sealed inside a folded parchment paper or banana-leaf parcel so it steams in its own juices and aromatics."],
+  ["Fumet", "A light, clear, concentrated fish stock simmered briefly (20–30 min) from non-oily white fish bones, aromatics, and white wine."],
+  ["Geosmin", "A natural earthy compound produced by algae and microbes in still freshwater lakes that can give pond fish a mild muddy note; citrus, vinegar, or ginger neutralise it."],
+  ["Ikejime", "A humane Japanese method of dispatching fish instantaneously by spiking the brain and draining blood, delaying rigor mortis and preserving superior sashimi texture and flavour."],
+  ["Leche de tigre", "Literally 'tiger's milk' — the zesty citrus, chilli, onion, and fish-juice marinade that acid-cures Peruvian ceviche."],
+  ["Malossol", "Russian for 'lightly salted' — indicates premium caviar cured with minimal salt (typically under 4%) to preserve pure egg flavour."],
+  ["Myotomes", "The short, W-shaped muscle segments in fish separated by thin collagen sheets; they separate into tender 'flakes' once cooked."],
+  ["Pin-boning", "Pulling out the fine, needle-like intramuscular bones along the centre line of a fillet using fish tweezers."],
+  ["Sashimi-grade", "Fish handled with strict cold-chain hygiene and commercial ultra-low freezing (where required) to destroy parasites for safe raw consumption."],
+  ["Shucking", "Opening the hinged shell of a live oyster or clam with a short, sturdy shucking knife while preserving its natural briny liquor."],
+  ["Suprême", "A prime, boneless diagonal portion cut from the thickest part of a large fish fillet."],
+  ["Tronçon", "A bone-in cross-section steak cut specifically from a large flatfish such as turbot or halibut."]
+];
+
+function renderGlossary(q) {
+  const term = (q || "").trim().toLowerCase();
+  const list = term ? GLOSSARY.filter(x => x[0].toLowerCase().includes(term) || x[1].toLowerCase().includes(term)) : GLOSSARY;
+  document.getElementById("gls").innerHTML = list.length
+    ? list.map(x => `<div class="gl-item"><b>${x[0]}</b><p>${x[1]}</p></div>`).join("")
+    : `<p class="mut">No matching terms found.</p>`;
+}
+renderGlossary("");
+
+const ge = document.getElementById("ge"), gls = document.getElementById("gls"), glSearch = document.getElementById("glSearch");
+glSearch.addEventListener("input", e => renderGlossary(e.target.value));
+
+
+/* Scrollspy for sticky nav */
+const nl = document.getElementById("navLinks"), navAs = [...nl.querySelectorAll("a")], secs = navAs.map(a => document.querySelector(a.hash));
+let curSec = -1, ticking = 0;
+function spy() {
+  ticking = 0;
+  let idx = 0;
+  secs.forEach((s, k) => { if (s && s.getBoundingClientRect().top < innerHeight * 0.38) idx = k; });
+  if (idx === curSec) return;
+  curSec = idx;
+  navAs.forEach((a, k) => a.classList.toggle("on", k === idx));
+  const a = navAs[idx];
+  if (a) nl.scrollTo({ left: a.offsetLeft - (nl.clientWidth - a.offsetWidth) / 2, behavior: FIQ.reduce ? "auto" : "smooth" });
+}
+addEventListener("scroll", () => { if (!ticking) ticking = requestAnimationFrame(spy); }, { passive: true });
+spy();
+
+/* Initialize shared FlavourIQ behaviours (theme, bubbles, progress bar, modal, glossary toggle, viewer counter #vc) */
+FIQ.page({ key: "seafood", bubbles: 12, bub: "#ffffff55" });
+
+/* Sync glossary search input visibility with FIQ.page's #ge toggle */
+ge.addEventListener("click", () => {
+  const o = gls.classList.contains("o");
+  glSearch.classList.toggle("o", o);
+  if (o) glSearch.focus();
+});
+</script><script src="../assets/fiq-common.js" defer></script></body></html>
